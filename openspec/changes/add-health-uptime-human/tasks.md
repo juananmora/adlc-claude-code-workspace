@@ -88,14 +88,16 @@ Agentes necesarios: `backend-engineer`, `qa-engineer`, `security-engineer`,
   `status` se mantiene sin renombrar (RNF-01, RNF-03) — depende de 2.1,
   2.2, 3.1, 3.2
   - Verificación: `reports/iter-14/reviewer.md`, veredicto APROBAR o
-    CAMBIOS REQUERIDOS. **Resultado real: RECHAZAR** (RNF-02 en rojo por
+    CAMBIOS REQUERIDAS. **Resultado real: RECHAZAR** (RNF-02 en rojo por
     7 HIGH transitivos; ver tarea 4.2).
-- [ ] 4.2 Re-auditar sobre el diff final una vez 1.5 y 3.3 estén en verde,
+- [x] 4.2 Re-auditar sobre el diff final una vez 1.5 y 3.3 estén en verde,
   y emitir veredicto definitivo (APROBAR / CAMBIOS REQUERIDOS / RECHAZAR)
   (RF-01, RF-02, RF-03, RNF-01, RNF-02, RNF-03) — depende de 1.5, 2.1, 2.2,
   3.1, 3.3
-  - Verificación: nueva entrada en `reports/iter-14/reviewer.md` con
-    veredicto APROBAR y tabla de criterios 7/7 en verde.
+  - Verificación: addendum en `reports/iter-14/reviewer.md` ("Re-auditoría
+    definitiva..."), veredicto **APROBAR**, tabla de criterios 8/8 en verde
+    (re-ejecutados por mí: `npm test` 511/511, `npm audit --audit-level=high`
+    0 hallazgos, `tsc --noEmit` limpio, `openspec validate --strict` válido).
 
 ## 5. Verificación de integración
 

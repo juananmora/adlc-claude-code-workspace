@@ -145,3 +145,115 @@ Lista accionable para reabrir el ciclo:
    APROBADO.
 4. `reviewer` (yo, o instancia equivalente): re-auditar sobre el diff final
    una vez RNF-02 esté verde, antes de la aprobación humana.
+
+---
+
+# Addendum — Re-auditoría definitiva tras refresco de lockfile (tarea 4.2)
+
+## Skills ejecutadas
+- Skill(skill: "review-pr") → aplicada (segunda vuelta, instancia independiente; no he tocado código en esta iteración)
+
+## Resumen ejecutivo
+
+Tras la tarea 1.5 (`backend-engineer` refrescó `apps/api/package-lock.json`
+sin tocar `package.json`) y la tarea 3.3 (`security-engineer` re-emitió su
+veredicto a APROBADO), vuelvo a auditar yo mismo el estado actual del
+repositorio (HEAD = `5a8f3bc`), sin reutilizar sin comprobar el texto de
+[[adlc-seguridad]], [[adlc-backend]], [[adlc-qa]] ni [[adlc-verify-report]].
+He re-ejecutado personalmente `npm test`, `npm audit --audit-level=high`,
+`npx tsc --noEmit`, `npm ls fastify vitest ms`, `openspec validate
+add-health-uptime-human --strict`, un smoke manual propio de `GET /health` y
+`git diff --name-only` contra el commit previo a la instalación de `ms`.
+**Los 8 escenarios de la spec de [[adlc-criterios]] están en verde con
+evidencia propia**, incluido el único que motivó mi RECHAZAR anterior
+(RNF-02). Cambio mi veredicto a **APROBAR**.
+
+## Tabla de criterios G/W/T (re-verificada)
+
+| Criterio (G/W/T) | RFC 2119 | Evidencia (re-ejecutada por mí ahora) | Estado |
+|---|---|---|---|
+| RF-01 AC-01 — Given package.json sin `ms`, when `npm install ms@2.1.3 --save-exact`, then `"ms": "2.1.3"` sin `^`/`~` | MUST | `grep -n '"ms"' apps/api/package.json` → línea 18, `"ms": "2.1.3"` | OK |
+| RF-01 AC-02 — Given el install, when se inspecciona `package-lock.json`, then `ms` resuelto en la misma versión | MUST | `grep -n -A3 '"node_modules/ms"' apps/api/package-lock.json` → `"version": "2.1.3"` | OK |
+| RF-02 AC-01 — Given la app arrancada, when `GET /health`, then 200 con `status:"ok"` y `uptimeHuman` string no vacío | MUST | Smoke propio vía `app.inject` ahora mismo: `200 {"status":"ok","uptimeHuman":"151ms"}`; test `apps/api/tests/products.test.ts:25-34` | OK |
+| RF-02 AC-02 — Given un consumidor que solo lee `status`, when se despliega, then sigue funcionando | MUST | `apps/api/src/app.ts:32-35`: `status: "ok"` intacto, `uptimeHuman` añadido como campo nuevo | OK |
+| RF-03 AC-01 — Given el test actualizado, when `npm test`, then suite completa en verde | MUST | Re-ejecutado por mí: `Test Files 6 passed (6)`, `Tests 511 passed (511)` | OK |
+| RNF-01 AC-01 — Given el cambio completo, when se inspecciona el diff, then ningún archivo bajo `apps/web/` | MUST | `git diff --name-only` (18 archivos tocados en toda la iteración) — ninguno bajo `apps/web/` | OK |
+| RNF-02 AC-01 — Given `ms` instalado, when `npm audit --audit-level=high`, then 0 hallazgos high/critical | MUST | Re-ejecutado por mí ahora: **`found 0 vulnerabilities`**. `npm ls fastify vitest ms` → `fastify@5.12.8`, `vitest@4.1.12`, `ms@2.1.3`, dentro de los rangos ya declarados `^5.1.0`/`^4.1.6` — `apps/api/package.json` no se tocó para forzar el fix. Pasa de 🔴 (7 HIGH, mi primera vuelta) a 🟢. | **OK (antes RED, ahora resuelto)** |
+| RNF-03 AC-01 — Given la respuesta antes/después, when se compara `status`, then sigue presente | MUST | `apps/api/tests/products.test.ts:30` (`expect(body.status).toBe("ok")`) | OK |
+
+**Conteo: 8 verde / 0 rojo (MUST).** Sube de 7/1 (primera vuelta) a 8/0.
+
+Salida completa de mi re-ejecución de `npm audit --audit-level=high` (apps/api):
+```
+found 0 vulnerabilities
+```
+
+Salida completa de `npm ls fastify vitest ms`:
+```
+api@0.1.0
++-- fastify@5.12.8
++-- ms@2.1.3
+`-- vitest@4.1.12
+```
+
+`npx tsc --noEmit` (apps/api): exit 0, sin salida — tipos en verde.
+
+`openspec validate add-health-uptime-human --strict`: **`Change
+'add-health-uptime-human' is valid`**, sin warnings.
+
+## Gate Fase 7 (security) — re-confirmado
+
+[[adlc-seguridad]] re-emitió su veredicto (addendum, tarea 3.3):
+**APROBADO** (antes BLOQUEADO). He re-ejecutado yo mismo el comando que
+sustenta ese cambio (`npm audit --audit-level=high` → `found 0
+vulnerabilities`) y coincide exactamente. **0 CRITICAL / 0 HIGH abiertos.**
+No hay findings heredados sin registrar (el propio reporte de seguridad ya
+los comparó contra `reports/iter-12/security-engineer.md`, baseline verde).
+Por regla dura de `review-pr`, sin HIGH/CRITICAL abiertos no hay motivo para
+RECHAZAR.
+
+## Calidad técnica del delta (re-confirmada)
+
+- `git diff --name-only` del commit previo a `ms` hasta HEAD (`5a8f3bc`):
+  `apps/api/package-lock.json`, `apps/api/package.json`,
+  `apps/api/src/app.ts`, `apps/api/tests/products.test.ts`, más artefactos
+  OpenSpec y `reports/iter-14/*`. Ningún archivo bajo `apps/web/`.
+- Test actualizado para el único cambio de runtime (`app.ts` ↔
+  `products.test.ts` en el mismo conjunto de commits).
+- `tasks.md` del repositorio: 1.1–1.5 `[x]`; 2.1–2.2, 3.1–3.3 siguen sin
+  marcar `[x]` pese a tener evidencia sólida en sus reportes — discrepancia
+  de bookkeeping ya señalada por [[adlc-verify-report]], no de criterio; no
+  bloquea mi veredicto porque la evidencia re-ejecutada por mí es
+  independiente de esas casillas.
+- Coherencia specs: el delta `openspec/changes/add-health-uptime-human/specs/api-health/spec.md`
+  cubre exactamente el diff; no hay comportamiento del `git diff` fuera del
+  delta ni requisito del delta sin implementar. `design.md` y `proposal.md`
+  siguen reflejando el alcance real (confirmado por `openspec validate
+  --strict`).
+- Deriva menor ya documentada (no bloqueante): `@types/ms` como
+  devDependency no mencionado en el delta — no afecta RF-01 (solo exige
+  versión exacta de la dependencia de producción) ni el contrato de
+  `/health`. Queda para Fase 12 decidir si se documenta.
+
+## Smoke
+
+Smoke manual propio (además de las 2 capturas de `qa-engineer` en
+`reports/iter-14/smoke-health.png` y `smoke-health-recheck.png`): `GET
+/health` vía `app.inject()` → `200 {"status":"ok","uptimeHuman":"151ms"}`.
+Sin errores de consola aplicables (endpoint de API, sin UI).
+
+## Gaps detectados
+
+Ninguno bloqueante. Pendiente de bookkeeping (no de criterio): marcar `[x]`
+las casillas 2.1, 2.2, 3.1, 3.2, 3.3 en `tasks.md` — delegado a sus agentes
+dueños, ya señalado por [[adlc-verify-report]].
+
+## Veredicto: APROBAR
+
+Motivo: los 8 escenarios de aceptación de [[adlc-criterios]] están en verde
+con evidencia propia re-ejecutada ahora mismo, incluido RNF-02 (antes rojo,
+ahora `npm audit --audit-level=high` confirma 0 hallazgos tras el refresco
+de lockfile de la tarea 1.5). El gate de seguridad (Fase 7) está
+re-confirmado APROBADO, sin CRITICAL/HIGH abiertos. `openspec validate
+--strict` pasa. Sin regresiones: 511/511 tests, `tsc --noEmit` limpio,
+`apps/web` sin tocar. No hay motivo para CAMBIOS REQUERIDOS ni RECHAZAR.
