@@ -1,4 +1,5 @@
 import Fastify, { type FastifyError, type FastifyInstance } from "fastify";
+import ms from "ms";
 import cors from "@fastify/cors";
 import sensible from "@fastify/sensible";
 import { loadConfig, type AppConfig } from "./config.js";
@@ -28,7 +29,10 @@ export async function buildApp(options: BuildAppOptions = {}): Promise<FastifyIn
 
   await app.register(sensible);
 
-  app.get("/health", async () => ({ status: "ok" }));
+  app.get("/health", async () => ({
+    status: "ok",
+    uptimeHuman: ms(Math.round(process.uptime() * 1000)),
+  }));
 
   await app.register(productsRoutes);
   await app.register(albumsRoutes);

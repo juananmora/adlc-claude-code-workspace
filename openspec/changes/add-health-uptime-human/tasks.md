@@ -14,19 +14,19 @@ Agentes necesarios: `backend-engineer`, `qa-engineer`, `security-engineer`,
 
 ## 1. backend-engineer
 
-- [ ] 1.1 Instalar `ms` en `apps/api` fijada en versión exacta con
+- [x] 1.1 Instalar `ms` en `apps/api` fijada en versión exacta con
   `npm install ms@<versión> --save-exact` (RF-01)
   - Verificación: `grep '"ms"' apps/api/package.json` sin `^`/`~`; `git diff -- apps/api/package-lock.json` muestra la entrada `ms`.
-- [ ] 1.2 Añadir `uptimeHuman` al handler de `GET /health` en
+- [x] 1.2 Añadir `uptimeHuman` al handler de `GET /health` en
   `apps/api/src/app.ts` usando `ms(Math.round(process.uptime() * 1000))`,
   sin tocar el campo `status` (RF-02, RNF-03) — depende de 1.1
   - Verificación: inspección de `apps/api/src/app.ts` (handler `/health`).
-- [ ] 1.3 Actualizar `describe("health")` en
+- [x] 1.3 Actualizar `describe("health")` en
   `apps/api/tests/products.test.ts` para esperar `status: "ok"` y
   `uptimeHuman` como string no vacío, en vez del `toEqual` exacto previo
   (RF-03) — depende de 1.2
   - Verificación: `npm test` en `apps/api`.
-- [ ] 1.4 Confirmar que ningún archivo bajo `apps/web/` aparece modificado
+- [x] 1.4 Confirmar que ningún archivo bajo `apps/web/` aparece modificado
   (RNF-01) — depende de 1.1, 1.2, 1.3
   - Verificación: `git diff --name-only` sin rutas `apps/web/...`.
 
