@@ -23,10 +23,14 @@ afterAll(async () => {
 });
 
 describe("health", () => {
-  it("returns 200 with status ok", async () => {
+  it("returns 200 with status ok and a human-readable uptime", async () => {
     const res = await app.inject({ method: "GET", url: "/health" });
     expect(res.statusCode).toBe(200);
-    expect(res.json()).toEqual({ status: "ok" });
+    const body = res.json() as { status: string; uptimeHuman: string };
+    expect(body.status).toBe("ok");
+    expect(typeof body.uptimeHuman).toBe("string");
+    expect(body.uptimeHuman.length).toBeGreaterThan(0);
+    expect(body.uptimeHuman).toMatch(/^\d+(\.\d+)?\s?(ms|s|m|h|d)$/);
   });
 });
 

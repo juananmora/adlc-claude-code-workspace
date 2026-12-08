@@ -100,8 +100,8 @@ testing:
 # Cualquier decisión que cambie cómo se trabaja con este repo entra aquí
 # con rationale y commit hash.
 history:
-  iterations_closed: 12
-  last_close: "2026-05-28"  # iter-12 commit 207cc03 (PR #2 merged)
+  iterations_closed: 13
+  last_close: "2026-12-08"  # iter-14 commit 6879754 (add-health-uptime-human)
 
   decisions:
     - id: "DEC-001"
@@ -356,3 +356,52 @@ history:
         Pendientes humanos: ejecutar T-01 a T-05, decidir runner unitario
         para apps/web, confirmar área de dominio y corregir CLAUDE.md.
       commit: "pendiente"
+    - id: "DEC-009"
+      date: "2026-12-08"
+      title: "iter-14: GET /health expone uptimeHuman — primera iteración homologada con SonarCloud/Snyk"
+      rationale: |
+        Intent de prueba de las integraciones de calidad SonarCloud y Snyk
+        sobre apps/api (slug add-health-uptime-human). Añade la dependencia
+        de producción `ms@2.1.3` fijada en versión exacta (sin `^`/`~`) y
+        expone `uptimeHuman` en `GET /health` junto al `status` existente,
+        sin tocar apps/web ni el contrato previo del endpoint.
+
+        Entregables:
+        - apps/api/package.json + package-lock.json: `ms@2.1.3` como
+          dependencia de producción exacta, más `@types/ms` como
+          devDependency (deriva menor no normativa, documentada en el
+          delta de spec al archivar).
+        - apps/api/src/app.ts: handler `/health` añade
+          `uptimeHuman: ms(Math.round(process.uptime() * 1000))`.
+        - apps/api/tests/products.test.ts: `describe("health")` actualizado
+          para `status` + forma de `uptimeHuman` (ya no `toEqual` exacto).
+
+        Re-plan durante la iteración: la primera vuelta del reviewer
+        (tarea 4.1) dio RECHAZAR por 7 HIGH transitivos de
+        `fastify`/`vitest` (no relacionados con `ms`, pero bloqueantes para
+        RNF-02). Se añadieron las tareas 1.5 (refrescar
+        `package-lock.json` con `npm install` sin tocar `package.json`),
+        3.3 (re-emitir veredicto de seguridad) y 4.2 (re-auditoría
+        definitiva del reviewer). Lección ya registrada como team knowledge
+        compartido: instalar una dependencia nueva no refresca las
+        transitivas de las ya existentes aunque sus rangos semver ya
+        permitan las versiones parcheadas.
+
+        Gates:
+        - security-engineer: BLOQUEADO → **APROBADO** tras el refresco de
+          lockfile (tarea 3.3). 0 CRITICAL/0 HIGH/0 MEDIUM/0 LOW. `ms`
+          sin hallazgos de supply-chain.
+        - reviewer: RECHAZAR (primera vuelta, 7/1) → **APROBAR** (segunda
+          vuelta, 8/0, tarea 4.2) tras re-ejecutar él mismo tests, audit,
+          type-check y `openspec validate --strict`.
+        - Tests: vitest 511/511 en apps/api. `npm audit --audit-level=high`
+          en 0. `git diff` confirma 0 archivos bajo apps/web/.
+        - Smoke MCP: `GET /health` → 200 `{"status":"ok","uptimeHuman":"<n><unidad>"}`.
+
+        Specs movidas tras cierre:
+        - openspec/changes/add-health-uptime-human/specs/api-health/spec.md
+          → specs/areas/api-health/spec.md (nueva área).
+
+        Reportes en reports/iter-14/. Verify-report en
+        openspec/changes/archive/2026-12-08-add-health-uptime-human/verify-report.md.
+      commit: "6879754"
