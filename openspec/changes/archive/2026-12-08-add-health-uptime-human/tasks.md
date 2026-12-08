@@ -51,12 +51,12 @@ Agentes necesarios: `backend-engineer`, `qa-engineer`, `security-engineer`,
 
 ## 2. qa-engineer
 
-- [ ] 2.1 Ejecutar la suite completa de `apps/api` y confirmar que
+- [x] 2.1 Ejecutar la suite completa de `apps/api` y confirmar que
   `describe("health")` pasa con el nuevo campo (RF-03) — depende de 1.3,
   re-ejecutar tras 1.5
   - Verificación: `npm test` (workspace `apps/api`), reporte en
     `reports/iter-14/qa-engineer.md`.
-- [ ] 2.2 Smoke manual de `GET /health` validando que la respuesta trae
+- [x] 2.2 Smoke manual de `GET /health` validando que la respuesta trae
   `status: "ok"` y `uptimeHuman` con forma de `ms` (p. ej. `"2h"`, `"45s"`)
   (RF-02, RNF-03) — depende de 1.2
   - Verificación: captura de la respuesta HTTP en
@@ -64,18 +64,18 @@ Agentes necesarios: `backend-engineer`, `qa-engineer`, `security-engineer`,
 
 ## 3. security-engineer
 
-- [ ] 3.1 Ejecutar `npm audit --audit-level=high` en `apps/api` tras
+- [x] 3.1 Ejecutar `npm audit --audit-level=high` en `apps/api` tras
   instalar `ms` y confirmar 0 hallazgos high/critical (RNF-02) — depende
   de 1.1 y 1.5 (el primer intento sin 1.5 dio 7 HIGH y motivó el RECHAZAR)
   - Verificación: salida de `npm audit --audit-level=high` en
     `reports/iter-14/security-engineer.md`.
-- [ ] 3.2 Revisar la dependencia `ms` (origen, mantenimiento, superficie de
+- [x] 3.2 Revisar la dependencia `ms` (origen, mantenimiento, superficie de
   ataque) dado que queda fijada sin rango semver (RF-01, RNF-02) —
   depende de 1.1
   - Verificación: apartado de supply-chain en
     `reports/iter-14/security-engineer.md`, veredicto APROBADO o con
     hallazgos no bloqueantes.
-- [ ] 3.3 Re-emitir el veredicto del gate Fase 7 (CRITICAL/HIGH abiertos →
+- [x] 3.3 Re-emitir el veredicto del gate Fase 7 (CRITICAL/HIGH abiertos →
   BLOQUEADO; 0 CRITICAL/HIGH → APROBADO) tras el refresco de 1.5 (RNF-02)
   — depende de 1.5, 3.1
   - Verificación: línea de veredicto en `reports/iter-14/security-engineer.md`
@@ -101,7 +101,7 @@ Agentes necesarios: `backend-engineer`, `qa-engineer`, `security-engineer`,
 
 ## 5. Verificación de integración
 
-- [ ] 5.1 Confirmar en `openspec/changes/add-health-uptime-human/verify-report.md`
+- [x] 5.1 Confirmar en `openspec/changes/add-health-uptime-human/verify-report.md`
   que los seis criterios (RF-01, RF-02, RF-03, RNF-01, RNF-02, RNF-03)
   quedan en verde con evidencia de los reportes de `reports/iter-14/`
   (RF-01, RF-02, RF-03, RNF-01, RNF-02, RNF-03) — depende de 1.4, 1.5,
