@@ -92,3 +92,83 @@ de RF-01/RF-02/RF-03.
 - `security-engineer` (3.1, 3.2): revisar `npm audit` (ver nota arriba) y la
   cadena de suministro de `ms`.
 - `reviewer` (4.1): diff acotado a los 4 archivos listados.
+
+---
+
+## Segunda vuelta — tarea 1.5 (refresco de lockfile tras veredicto RECHAZAR)
+
+### Skills ejecutadas
+- Skill(skill: "generate-product-api") → aplicada (no se toca el patrón de área del catálogo; esta vuelta es exclusivamente mantenimiento de dependencias sobre el mismo handler `GET /health`).
+
+### Alcance (spec-anchored)
+
+Solo la tarea `1.5` de `openspec/changes/add-health-uptime-human/tasks.md` §1
+(backend-engineer), motivada por el veredicto **RECHAZAR** del `reviewer` en
+la primera vuelta (ver [[adlc-review]]): `npm audit --audit-level=high` daba
+7 HIGH en dependencias **transitivas** de `fastify`/`vitest`
+(`find-my-way`, `nanoid`, `vite`, `source-map-js`, `postcss`, `fast-uri`,
+`esbuild`) ya permitidas por los rangos `^5.1.0`/`^4.1.6` existentes en
+`apps/api/package.json`. El delta [[api-health]] no cambia (RNF-02 ya exigía
+0 hallazgos high/critical); solo se refresca el lockfile.
+
+### Qué hice
+
+`npm install` simple no movía nada (el lockfile ya resolvía dentro del rango
+y los `node_modules` existentes se reutilizaban). `npm update` falló con un
+bug conocido de `npm@10.9.9`/arborist al resolver los peerDependencies
+opcionales de `vitest` (`Cannot read properties of null (reading 'edgesOut')`).
+Rodeé el bug instalando explícitamente, con `--legacy-peer-deps`, las
+versiones más recientes dentro de los rangos ya declarados:
+`fastify@5.12.8`, `vitest@4.1.12` y, para las transitivas optional-peer que
+quedaban ancladas a versiones antiguas (`vite`, `postcss`, `nanoid`,
+`source-map-js`, `fast-uri`, `esbuild`), sus últimas versiones compatibles
+(`vite@8.4.2` dentro del rango `^6||^7||^8` que exige `vitest@4.1.12`,
+`fast-uri@3.1.9` dentro de `^3.0.1` que exige `ajv`, etc.). Esos comandos de
+`npm install <pkg>@<versión>` añaden temporalmente el paquete como
+dependencia directa en `package.json` (efecto colateral del propio npm), así
+que, una vez resuelto el árbol, **restauré `package.json` a su contenido
+original byte a byte** y validé con `npm ci` que el lockfile seguía siendo
+consistente con los rangos ya declarados (sin pins nuevos en `package.json`).
+
+### Resultado de comandos (evidencia real)
+
+- `npm audit --audit-level=high` **antes**: 10 vulnerabilidades (1 low, 2
+  moderate, **7 high**) — el mismo hallazgo que motivó el RECHAZAR.
+- `npm audit --audit-level=high` **después** del refresco: `found 0
+  vulnerabilities`.
+- `git diff -- apps/api/package.json`: **sin cambios** (verificado con
+  `diff` byte a byte contra el `package.json` previo a esta vuelta).
+- `npm ci` en `apps/api` tras restaurar `package.json`: éxito, `found 0
+  vulnerabilities` — confirma que el lockfile es consistente con los rangos
+  declarados (`^5.1.0` para fastify, satisfecho por 5.12.8; `^4.1.6` para
+  vitest, satisfecho por 4.1.12) sin necesidad de ampliar ningún rango.
+- `npm test` (vitest run) en `apps/api`: **6 test files, 511/511 passing**
+  (sin regresión).
+- `npx tsc --noEmit`: exit 0, sin warnings.
+- `git status --porcelain`: único archivo modificado,
+  `apps/api/package-lock.json`. `apps/api/package.json` y todo `apps/web/`
+  sin cambios.
+
+### Archivos modificados en esta vuelta
+
+- `apps/api/package-lock.json` — refrescado (416 inserciones / 476
+  eliminaciones): `fastify` 5.8.5→5.12.8, `vitest` 4.1.6→4.1.12, y las
+  transitivas optional-peer `vite`, `postcss`, `nanoid`, `source-map-js`,
+  `fast-uri`, `esbuild` a sus últimas versiones parcheadas dentro de los
+  rangos ya permitidos. **Cero cambios en `apps/api/package.json`.**
+- `openspec/changes/add-health-uptime-human/tasks.md` — marcada `[x]` la
+  tarea 1.5.
+
+### Tareas marcadas en tasks.md
+
+- [x] 1.5 (backend-engineer) — verificada: `git diff -- apps/api/package.json`
+  sin cambios; `npm test` 511/511 en verde; `npm audit --audit-level=high`
+  en 0 hallazgos.
+
+### Pendientes / handoffs
+
+- `security-engineer` (3.3): re-emitir el veredicto del gate con `npm audit`
+  ahora en 0 vulnerabilidades (antes 7 HIGH).
+- `reviewer` (4.2): re-auditoría definitiva sobre el diff final
+  (`package-lock.json` refrescado, `package.json` intacto).
+- `integración` (5.1): cerrar `verify-report.md` con RNF-02 en verde.

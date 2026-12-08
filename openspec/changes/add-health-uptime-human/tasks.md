@@ -40,7 +40,7 @@ Agentes necesarios: `backend-engineer`, `qa-engineer`, `security-engineer`,
 - [x] 1.4 Confirmar que ningún archivo bajo `apps/web/` aparece modificado
   (RNF-01) — depende de 1.1, 1.2, 1.3
   - Verificación: `git diff --name-only` sin rutas `apps/web/...`.
-- [ ] 1.5 Refrescar `apps/api/package-lock.json` con `npm install` (sin
+- [x] 1.5 Refrescar `apps/api/package-lock.json` con `npm install` (sin
   tocar `package.json`) para que `fastify`, `vitest` y sus transitivas
   (`find-my-way`, `nanoid`, `vite`, `source-map-js`, `postcss`) resuelvan a
   las versiones parcheadas ya permitidas por los rangos `^5.1.0`/`^4.1.6`
