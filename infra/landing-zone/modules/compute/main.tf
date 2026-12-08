@@ -98,9 +98,10 @@ resource "azurerm_container_app" "api" {
   }
 
   ingress {
-    external_enabled = !local.ingress_internal
-    target_port      = var.target_port
-    transport        = "auto"
+    external_enabled        = !local.ingress_internal
+    target_port             = var.target_port
+    transport               = "auto"
+    client_certificate_mode = "ignore" # explicito: sin mTLS de cliente, ingress publico gestionado por Front Door/WAF fuera de este modulo
 
     traffic_weight {
       latest_revision = true

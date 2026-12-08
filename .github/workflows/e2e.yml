@@ -48,7 +48,7 @@ jobs:
       # --- API ---
       - name: Install API deps
         working-directory: apps/api
-        run: npm ci
+        run: npm ci --ignore-scripts
 
       - name: Build API
         working-directory: apps/api
@@ -73,7 +73,7 @@ jobs:
       # --- Web ---
       - name: Install Web deps
         working-directory: apps/web
-        run: npm ci
+        run: npm ci --ignore-scripts
 
       - name: Build Web
         working-directory: apps/web
@@ -81,7 +81,7 @@ jobs:
 
       - name: Install Playwright browser
         working-directory: apps/web
-        run: npx playwright install --with-deps chromium
+        run: npm exec --no -- playwright install --with-deps chromium
 
       - name: Start Web (background, port 3001)
         working-directory: apps/web

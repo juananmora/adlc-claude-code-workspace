@@ -35,6 +35,10 @@ resource "azurerm_mssql_server" "this" {
     object_id                   = var.azuread_admin_object_id
     azuread_authentication_only = false
   }
+
+  identity {
+    type = "SystemAssigned"
+  }
 }
 
 resource "azurerm_mssql_database" "this" {
