@@ -13,7 +13,7 @@ Agentes del catálogo elegidos, con la skill que invocan: `backend-engineer`
 
 ## 1. backend-engineer
 
-- [ ] 1.1 Implementar `GET /api/version` en `apps/api` (nueva ruta o handler en
+- [x] 1.1 Implementar `GET /api/version` en `apps/api` (nueva ruta o handler en
   `apps/api/src/app.ts` / `apps/api/src/routes/version.ts`) que lee `name` y
   `version` de `apps/api/package.json` y resuelve `commit` con el orden de
   `design.md`: `process.env.GIT_COMMIT` → `git rev-parse --short HEAD` vía
@@ -21,18 +21,18 @@ Agentes del catálogo elegidos, con la skill que invocan: `backend-engineer`
   siempre `200`. (RF-01)
   - Verificación: `apps/api/tests/version.test.ts` (AC-01) + `npm test` en
     `apps/api`.
-- [ ] 1.2 Tests Vitest del endpoint con `app.inject()` siguiendo el patrón de
+- [x] 1.2 Tests Vitest del endpoint con `app.inject()` siguiendo el patrón de
   `apps/api/tests/products.test.ts`: shape 200 (`name`, `version`, `commit`),
   caso con `GIT_COMMIT` fijado en el test, y caso sin ninguna fuente de
   commit devolviendo `"dev"`. Depende de 1.1. (RF-04)
   - Verificación: `npm test` en `apps/api`, suite completa en verde incluidos
     estos casos.
-- [ ] 1.3 Confirmar que `GET /health` no cambia de contrato: ejecutar la
+- [x] 1.3 Confirmar que `GET /health` no cambia de contrato: ejecutar la
   suite existente (`apps/api/tests/products.test.ts`, `describe("health")`)
   sin tocar sus aserciones tras añadir la ruta nueva. Depende de 1.1. (RNF-02)
   - Verificación: `npm test` en `apps/api`, ese `describe` pasa sin
     modificaciones.
-- [ ] 1.4 Verificar que no se añaden dependencias en `apps/api`: la
+- [x] 1.4 Verificar que no se añaden dependencias en `apps/api`: la
   implementación usa solo `process.env` y `child_process` del runtime de
   Node. Depende de 1.1. (RNF-01)
   - Verificación: `git diff --name-only` no incluye
