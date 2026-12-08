@@ -602,7 +602,7 @@ function withReview(album: AlbumWithoutReview): Album {
 
 export const GENRES: readonly string[] = Array.from(
   new Set(albums.map((a) => a.genre)),
-).sort();
+).sort((a, b) => a.localeCompare(b));
 
 export function findAlbums({ q, band, genre }: FindAlbumsOptions = {}): Album[] {
   const normalized = q?.trim().toLowerCase() ?? "";

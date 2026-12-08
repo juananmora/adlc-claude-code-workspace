@@ -411,7 +411,7 @@ export const GAMES: readonly Game[] = [
  */
 export const GAME_GENRES: readonly string[] = Array.from(
   new Set(GAMES.map((g) => g.genre)),
-).sort();
+).sort((a, b) => a.localeCompare(b));
 
 export interface FindGamesOptions {
   q?: string;
