@@ -58,7 +58,7 @@ Agentes necesarios: `backend-engineer`, `qa-engineer`, `security-engineer`,
 
 ## 4. reviewer
 
-- [ ] 4.1 Revisar el diff completo (handler, test, `package.json`,
+- [x] 4.1 Revisar el diff completo (handler, test, `package.json`,
   `package-lock.json`) y confirmar que `apps/web` no aparece y que
   `status` se mantiene sin renombrar (RNF-01, RNF-03) — depende de 2.1,
   2.2, 3.1, 3.2
