@@ -100,8 +100,8 @@ testing:
 # Cualquier decisión que cambie cómo se trabaja con este repo entra aquí
 # con rationale y commit hash.
 history:
-  iterations_closed: 13
-  last_close: "2026-12-08"  # iter-14 commit 6879754 (add-health-uptime-human)
+  iterations_closed: 14
+  last_close: "2026-12-08"  # iter-15 commit pendiente (show-app-version)
 
   decisions:
     - id: "DEC-001"
@@ -405,3 +405,55 @@ history:
         Reportes en reports/iter-14/. Verify-report en
         openspec/changes/archive/2026-12-08-add-health-uptime-human/verify-report.md.
       commit: "6879754"
+    - id: "DEC-010"
+      date: "2026-12-08"
+      title: "iter-15: GET /api/version + footer con versión — nueva área app-version homologada"
+      rationale: |
+        Intent Footer version (slug show-app-version). Usuarios y soporte no
+        podían saber qué versión de `catalog-viewer` corría en cada entorno
+        ni qué commit se estaba viendo en preview.
+
+        Entregables:
+        - apps/api/src/routes/version.ts (nuevo): `GET /api/version` responde
+          `name`/`version` de `apps/api/package.json` y `commit` como hash
+          corto de git (`git rev-parse --short HEAD`), degradando a `"dev"`
+          sin metadatos `.git` (p. ej. imagen Docker). Registrado en
+          apps/api/src/app.ts sin auth, sin caché, sin prefijo de versión.
+        - apps/api/tests/version.test.ts: 6 tests (200 con los tres campos,
+          coincidencia con package.json, hash real de git, degradación a
+          "dev" simulando ausencia de .git, sin auth requerida).
+        - apps/web/lib/version-api.ts (nuevo): `fetchVersion()` vía
+          `resolveApiBase()`, `cache: "no-store"`, nunca lanza.
+        - apps/web/components/iron-deck-footer.tsx: muestra «Versión X.Y.Z
+          (commit)» o «Versión no disponible» sin romper el render de la
+          página, en las 6 áreas de layout.
+        - 2 specs E2E (version-footer.spec.ts, version-footer-fallback.spec.ts).
+        - apps/api/package.json + package-lock.json: refresco completo del
+          lockfile (solo @vitest/coverage-v8 como devDependency nueva),
+          aplicando la lección de team knowledge sobre refrescar el lockfile
+          al tocar dependencias.
+
+        Gates:
+        - security-engineer: **APROBADO**. 0 CRITICAL/0 HIGH/0 MEDIUM/0 LOW.
+          Sin dependencias de runtime nuevas, sin autenticación añadida, sin
+          secretos ni datos sensibles expuestos.
+        - reviewer: **APROBAR** (revisión independiente, 11/11 escenarios
+          MUST/SHALL verdes, `git diff` acotado al Impact previsto, sin
+          deriva spec↔código). Corrigió un desajuste de bookkeeping en
+          `tasks.md` (checkbox de 4.1 sin marcar pese a trabajo ya hecho).
+        - Tests: vitest 517/517 en apps/api. `npm run build` (tsc) exit 0.
+          `npm audit --audit-level=high` en 0. E2E version-footer* en verde.
+        - Smoke MCP contra el preview real: footer «VERSIÓN 0.1.0 (DEV)»
+          visible en home, /games y una 404, sin errores de consola nuevos.
+
+        Deuda identificada, no introducida por este cambio (ya documentada
+        en iter-14): 19 vulnerabilidades preexistentes en apps/web
+        (Next.js/sharp), fuera del diff de esta iteración.
+
+        Specs movidas tras cierre:
+        - openspec/changes/show-app-version/specs/app-version/spec.md
+          → specs/areas/app-version/spec.md (nueva área).
+
+        Reportes en reports/iter-15/. Verify-report en
+        openspec/changes/archive/2026-12-08-show-app-version/verify-report.md.
+      commit: "pendiente"
