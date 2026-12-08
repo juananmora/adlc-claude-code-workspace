@@ -81,7 +81,7 @@ lectura simple y su presentación).
 
 ## 4. security-engineer — gate Fase 7 (obligatorio)
 
-- [ ] 4.1 Revisión de seguridad del endpoint y del cliente: confirmar que no
+- [x] 4.1 Revisión de seguridad del endpoint y del cliente: confirmar que no
   se añade autenticación ni dependencia npm nueva (sin superficie de
   supply-chain nueva), que no se expone información sensible en `name`,
   `version` o `commit`, y re-ejecutar `npm audit --audit-level=high` en
@@ -93,7 +93,7 @@ lectura simple y su presentación).
 
 ## 5. reviewer — gate Fase 10 (obligatorio)
 
-- [ ] 5.1 Veredicto final: re-ejecutar tests, `npm audit`, type-check y
+- [x] 5.1 Veredicto final: re-ejecutar tests, `npm audit`, type-check y
   `openspec validate show-app-version --strict`; comprobar `git diff` para
   confirmar que solo cambian los archivos previstos en el Impact de la
   proposal (RF-01, RF-02, RF-03, RNF-01, RNF-02). Depende de 4.1
