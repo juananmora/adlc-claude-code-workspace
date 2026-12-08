@@ -15,7 +15,7 @@ lectura simple y su presentación).
 
 ## 1. backend-engineer — `GET /api/version`
 
-- [ ] 1.1 Crear `apps/api/src/routes/version.ts` con handler `GET /version`
+- [x] 1.1 Crear `apps/api/src/routes/version.ts` con handler `GET /version`
   (montado como `/api/version` si el prefijo de API lo requiere, o registrado
   junto al resto de rutas top-level como `/health`) que lee `name` y
   `version` de `apps/api/package.json` y resuelve `commit` ejecutando
@@ -24,13 +24,13 @@ lectura simple y su presentación).
   `.git` (RF-01, RNF-02)
   - Verificación: `apps/api/src/routes/version.ts` existe y exporta la ruta;
     `apps/api/tests/version.test.ts` (tarea 1.3) la ejercita.
-- [ ] 1.2 Registrar la ruta en `apps/api/src/app.ts` (junto a
+- [x] 1.2 Registrar la ruta en `apps/api/src/app.ts` (junto a
   `productsRoutes`, `albumsRoutes`, etc., o como handler directo igual que
   `/health`), sin autenticación, sin cabeceras de caché y sin prefijo de
   versión de API (RF-01, RNF-01)
   - Verificación: `apps/api/src/app.ts` — inspección + `curl -i
     http://localhost:4000/api/version` sin cabeceras extra responde `200`.
-- [ ] 1.3 Añadir `apps/api/tests/version.test.ts` cubriendo: 200 con los tres
+- [x] 1.3 Añadir `apps/api/tests/version.test.ts` cubriendo: 200 con los tres
   campos, `name`/`version` coincidentes con `package.json`, `commit` como
   hash corto de git cuando hay metadatos (comparando contra `git rev-parse
   --short HEAD`), y `commit: "dev"` cuando se simula su ausencia (mock de
