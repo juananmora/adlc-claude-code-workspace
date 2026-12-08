@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<testsuites id="" name="" tests="3" failures="0" skipped="0" errors="0" time="0">
+<testsuite name="version-footer.spec.ts" timestamp="2026-12-08T21:53:07.086Z" hostname="chromium" tests="2" failures="0" skipped="0" time="0.619" errors="0">
+<testcase name="footer - versión (app-version, happy path) › AC-01 el footer muestra «Versión X.Y.Z (commit)» en home, con los valores de GET /api/version" classname="version-footer.spec.ts" time="0.182">
+</testcase>
+<testcase name="footer - versión (app-version, happy path) › AC-02 el footer con versión aparece en varias rutas distintas (consoles, tours)" classname="version-footer.spec.ts" time="0.437">
+</testcase>
+</testsuite>
+<testsuite name="version-footer-fallback.spec.ts" timestamp="2026-12-08T21:53:21.275Z" hostname="chromium" tests="1" failures="0" skipped="0" time="0.884" errors="0">
+<testcase name="footer - versión (app-version, degradación RF-03) › AC-01/AC-02 el footer muestra «Versión no disponible» si la API no responde, sin romper el resto de la página" classname="version-footer-fallback.spec.ts" time="0.884">
+</testcase>
+</testsuite>
+</testsuites>

@@ -1,0 +1,1051 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<testsuites name="vitest tests" tests="517" failures="0" errors="0" time="0.339686938">
+    <testsuite name="tests/albums-review.test.ts" timestamp="2026-12-08T21:41:55.318Z" hostname="agent-fcf266a0-8db8-4823-9-c7ec0038" tests="99" failures="0" errors="0" skipped="0" time="0.04734967">
+        <testcase classname="tests/albums-review.test.ts" name="Album reviews dataset &gt; contains a review for every one of the 20 base albums" time="0.000749213">
+        </testcase>
+        <testcase classname="tests/albums-review.test.ts" name="Album reviews dataset &gt; album iron-maiden-number-of-the-beast &gt; has sections.historicalContext, sound, legacy as non-empty strings of &gt;= 200 chars" time="0.000135626">
+        </testcase>
+        <testcase classname="tests/albums-review.test.ts" name="Album reviews dataset &gt; album iron-maiden-number-of-the-beast &gt; has &gt;= 2 track highlights, each consistent with album.tracks" time="0.000132334">
+        </testcase>
+        <testcase classname="tests/albums-review.test.ts" name="Album reviews dataset &gt; album iron-maiden-number-of-the-beast &gt; has a rating with score in [1, 10] and non-empty justification" time="0.000105751">
+        </testcase>
+        <testcase classname="tests/albums-review.test.ts" name="Album reviews dataset &gt; album iron-maiden-number-of-the-beast &gt; has &gt;= 2 critic quotes, each well-formed" time="0.000183917">
+        </testcase>
+        <testcase classname="tests/albums-review.test.ts" name="Album reviews dataset &gt; album iron-maiden-powerslave &gt; has sections.historicalContext, sound, legacy as non-empty strings of &gt;= 200 chars" time="0.000072417">
+        </testcase>
+        <testcase classname="tests/albums-review.test.ts" name="Album reviews dataset &gt; album iron-maiden-powerslave &gt; has &gt;= 2 track highlights, each consistent with album.tracks" time="0.000103292">
+        </testcase>
+        <testcase classname="tests/albums-review.test.ts" name="Album reviews dataset &gt; album iron-maiden-powerslave &gt; has a rating with score in [1, 10] and non-empty justification" time="0.000046251">
+        </testcase>
+        <testcase classname="tests/albums-review.test.ts" name="Album reviews dataset &gt; album iron-maiden-powerslave &gt; has &gt;= 2 critic quotes, each well-formed" time="0.000162917">
+        </testcase>
+        <testcase classname="tests/albums-review.test.ts" name="Album reviews dataset &gt; album iron-maiden-seventh-son &gt; has sections.historicalContext, sound, legacy as non-empty strings of &gt;= 200 chars" time="0.000066917">
+        </testcase>
+        <testcase classname="tests/albums-review.test.ts" name="Album reviews dataset &gt; album iron-maiden-seventh-son &gt; has &gt;= 2 track highlights, each consistent with album.tracks" time="0.000106625">
+        </testcase>
+        <testcase classname="tests/albums-review.test.ts" name="Album reviews dataset &gt; album iron-maiden-seventh-son &gt; has a rating with score in [1, 10] and non-empty justification" time="0.000043292">
+        </testcase>
+        <testcase classname="tests/albums-review.test.ts" name="Album reviews dataset &gt; album iron-maiden-seventh-son &gt; has &gt;= 2 critic quotes, each well-formed" time="0.000115001">
+        </testcase>
+        <testcase classname="tests/albums-review.test.ts" name="Album reviews dataset &gt; album judas-priest-british-steel &gt; has sections.historicalContext, sound, legacy as non-empty strings of &gt;= 200 chars" time="0.0000585">
+        </testcase>
+        <testcase classname="tests/albums-review.test.ts" name="Album reviews dataset &gt; album judas-priest-british-steel &gt; has &gt;= 2 track highlights, each consistent with album.tracks" time="0.000103293">
+        </testcase>
+        <testcase classname="tests/albums-review.test.ts" name="Album reviews dataset &gt; album judas-priest-british-steel &gt; has a rating with score in [1, 10] and non-empty justification" time="0.000044417">
+        </testcase>
+        <testcase classname="tests/albums-review.test.ts" name="Album reviews dataset &gt; album judas-priest-british-steel &gt; has &gt;= 2 critic quotes, each well-formed" time="0.000174334">
+        </testcase>
+        <testcase classname="tests/albums-review.test.ts" name="Album reviews dataset &gt; album judas-priest-painkiller &gt; has sections.historicalContext, sound, legacy as non-empty strings of &gt;= 200 chars" time="0.000067292">
+        </testcase>
+        <testcase classname="tests/albums-review.test.ts" name="Album reviews dataset &gt; album judas-priest-painkiller &gt; has &gt;= 2 track highlights, each consistent with album.tracks" time="0.000106751">
+        </testcase>
+        <testcase classname="tests/albums-review.test.ts" name="Album reviews dataset &gt; album judas-priest-painkiller &gt; has a rating with score in [1, 10] and non-empty justification" time="0.000055001">
+        </testcase>
+        <testcase classname="tests/albums-review.test.ts" name="Album reviews dataset &gt; album judas-priest-painkiller &gt; has &gt;= 2 critic quotes, each well-formed" time="0.000104542">
+        </testcase>
+        <testcase classname="tests/albums-review.test.ts" name="Album reviews dataset &gt; album metallica-master-of-puppets &gt; has sections.historicalContext, sound, legacy as non-empty strings of &gt;= 200 chars" time="0.000056084">
+        </testcase>
+        <testcase classname="tests/albums-review.test.ts" name="Album reviews dataset &gt; album metallica-master-of-puppets &gt; has &gt;= 2 track highlights, each consistent with album.tracks" time="0.000081417">
+        </testcase>
+        <testcase classname="tests/albums-review.test.ts" name="Album reviews dataset &gt; album metallica-master-of-puppets &gt; has a rating with score in [1, 10] and non-empty justification" time="0.000040751">
+        </testcase>
+        <testcase classname="tests/albums-review.test.ts" name="Album reviews dataset &gt; album metallica-master-of-puppets &gt; has &gt;= 2 critic quotes, each well-formed" time="0.000147375">
+        </testcase>
+        <testcase classname="tests/albums-review.test.ts" name="Album reviews dataset &gt; album metallica-ride-the-lightning &gt; has sections.historicalContext, sound, legacy as non-empty strings of &gt;= 200 chars" time="0.00004925">
+        </testcase>
+        <testcase classname="tests/albums-review.test.ts" name="Album reviews dataset &gt; album metallica-ride-the-lightning &gt; has &gt;= 2 track highlights, each consistent with album.tracks" time="0.000081458">
+        </testcase>
+        <testcase classname="tests/albums-review.test.ts" name="Album reviews dataset &gt; album metallica-ride-the-lightning &gt; has a rating with score in [1, 10] and non-empty justification" time="0.000038667">
+        </testcase>
+        <testcase classname="tests/albums-review.test.ts" name="Album reviews dataset &gt; album metallica-ride-the-lightning &gt; has &gt;= 2 critic quotes, each well-formed" time="0.000110584">
+        </testcase>
+        <testcase classname="tests/albums-review.test.ts" name="Album reviews dataset &gt; album metallica-black-album &gt; has sections.historicalContext, sound, legacy as non-empty strings of &gt;= 200 chars" time="0.000050667">
+        </testcase>
+        <testcase classname="tests/albums-review.test.ts" name="Album reviews dataset &gt; album metallica-black-album &gt; has &gt;= 2 track highlights, each consistent with album.tracks" time="0.000077083">
+        </testcase>
+        <testcase classname="tests/albums-review.test.ts" name="Album reviews dataset &gt; album metallica-black-album &gt; has a rating with score in [1, 10] and non-empty justification" time="0.000035834">
+        </testcase>
+        <testcase classname="tests/albums-review.test.ts" name="Album reviews dataset &gt; album metallica-black-album &gt; has &gt;= 2 critic quotes, each well-formed" time="0.000096959">
+        </testcase>
+        <testcase classname="tests/albums-review.test.ts" name="Album reviews dataset &gt; album led-zeppelin-iv &gt; has sections.historicalContext, sound, legacy as non-empty strings of &gt;= 200 chars" time="0.000048625">
+        </testcase>
+        <testcase classname="tests/albums-review.test.ts" name="Album reviews dataset &gt; album led-zeppelin-iv &gt; has &gt;= 2 track highlights, each consistent with album.tracks" time="0.000075542">
+        </testcase>
+        <testcase classname="tests/albums-review.test.ts" name="Album reviews dataset &gt; album led-zeppelin-iv &gt; has a rating with score in [1, 10] and non-empty justification" time="0.000067292">
+        </testcase>
+        <testcase classname="tests/albums-review.test.ts" name="Album reviews dataset &gt; album led-zeppelin-iv &gt; has &gt;= 2 critic quotes, each well-formed" time="0.000094">
+        </testcase>
+        <testcase classname="tests/albums-review.test.ts" name="Album reviews dataset &gt; album led-zeppelin-physical-graffiti &gt; has sections.historicalContext, sound, legacy as non-empty strings of &gt;= 200 chars" time="0.000046417">
+        </testcase>
+        <testcase classname="tests/albums-review.test.ts" name="Album reviews dataset &gt; album led-zeppelin-physical-graffiti &gt; has &gt;= 2 track highlights, each consistent with album.tracks" time="0.000073917">
+        </testcase>
+        <testcase classname="tests/albums-review.test.ts" name="Album reviews dataset &gt; album led-zeppelin-physical-graffiti &gt; has a rating with score in [1, 10] and non-empty justification" time="0.000036959">
+        </testcase>
+        <testcase classname="tests/albums-review.test.ts" name="Album reviews dataset &gt; album led-zeppelin-physical-graffiti &gt; has &gt;= 2 critic quotes, each well-formed" time="0.000096959">
+        </testcase>
+        <testcase classname="tests/albums-review.test.ts" name="Album reviews dataset &gt; album black-sabbath-paranoid &gt; has sections.historicalContext, sound, legacy as non-empty strings of &gt;= 200 chars" time="0.000047458">
+        </testcase>
+        <testcase classname="tests/albums-review.test.ts" name="Album reviews dataset &gt; album black-sabbath-paranoid &gt; has &gt;= 2 track highlights, each consistent with album.tracks" time="0.000074459">
+        </testcase>
+        <testcase classname="tests/albums-review.test.ts" name="Album reviews dataset &gt; album black-sabbath-paranoid &gt; has a rating with score in [1, 10] and non-empty justification" time="0.000034751">
+        </testcase>
+        <testcase classname="tests/albums-review.test.ts" name="Album reviews dataset &gt; album black-sabbath-paranoid &gt; has &gt;= 2 critic quotes, each well-formed" time="0.000096876">
+        </testcase>
+        <testcase classname="tests/albums-review.test.ts" name="Album reviews dataset &gt; album black-sabbath-heaven-and-hell &gt; has sections.historicalContext, sound, legacy as non-empty strings of &gt;= 200 chars" time="0.000046667">
+        </testcase>
+        <testcase classname="tests/albums-review.test.ts" name="Album reviews dataset &gt; album black-sabbath-heaven-and-hell &gt; has &gt;= 2 track highlights, each consistent with album.tracks" time="0.000083293">
+        </testcase>
+        <testcase classname="tests/albums-review.test.ts" name="Album reviews dataset &gt; album black-sabbath-heaven-and-hell &gt; has a rating with score in [1, 10] and non-empty justification" time="0.000034375">
+        </testcase>
+        <testcase classname="tests/albums-review.test.ts" name="Album reviews dataset &gt; album black-sabbath-heaven-and-hell &gt; has &gt;= 2 critic quotes, each well-formed" time="0.000091625">
+        </testcase>
+        <testcase classname="tests/albums-review.test.ts" name="Album reviews dataset &gt; album megadeth-rust-in-peace &gt; has sections.historicalContext, sound, legacy as non-empty strings of &gt;= 200 chars" time="0.000047792">
+        </testcase>
+        <testcase classname="tests/albums-review.test.ts" name="Album reviews dataset &gt; album megadeth-rust-in-peace &gt; has &gt;= 2 track highlights, each consistent with album.tracks" time="0.000074334">
+        </testcase>
+        <testcase classname="tests/albums-review.test.ts" name="Album reviews dataset &gt; album megadeth-rust-in-peace &gt; has a rating with score in [1, 10] and non-empty justification" time="0.000788754">
+        </testcase>
+        <testcase classname="tests/albums-review.test.ts" name="Album reviews dataset &gt; album megadeth-rust-in-peace &gt; has &gt;= 2 critic quotes, each well-formed" time="0.0001055">
+        </testcase>
+        <testcase classname="tests/albums-review.test.ts" name="Album reviews dataset &gt; album slayer-reign-in-blood &gt; has sections.historicalContext, sound, legacy as non-empty strings of &gt;= 200 chars" time="0.000048875">
+        </testcase>
+        <testcase classname="tests/albums-review.test.ts" name="Album reviews dataset &gt; album slayer-reign-in-blood &gt; has &gt;= 2 track highlights, each consistent with album.tracks" time="0.000076751">
+        </testcase>
+        <testcase classname="tests/albums-review.test.ts" name="Album reviews dataset &gt; album slayer-reign-in-blood &gt; has a rating with score in [1, 10] and non-empty justification" time="0.000036">
+        </testcase>
+        <testcase classname="tests/albums-review.test.ts" name="Album reviews dataset &gt; album slayer-reign-in-blood &gt; has &gt;= 2 critic quotes, each well-formed" time="0.000092668">
+        </testcase>
+        <testcase classname="tests/albums-review.test.ts" name="Album reviews dataset &gt; album acdc-back-in-black &gt; has sections.historicalContext, sound, legacy as non-empty strings of &gt;= 200 chars" time="0.000047208">
+        </testcase>
+        <testcase classname="tests/albums-review.test.ts" name="Album reviews dataset &gt; album acdc-back-in-black &gt; has &gt;= 2 track highlights, each consistent with album.tracks" time="0.000073917">
+        </testcase>
+        <testcase classname="tests/albums-review.test.ts" name="Album reviews dataset &gt; album acdc-back-in-black &gt; has a rating with score in [1, 10] and non-empty justification" time="0.000034792">
+        </testcase>
+        <testcase classname="tests/albums-review.test.ts" name="Album reviews dataset &gt; album acdc-back-in-black &gt; has &gt;= 2 critic quotes, each well-formed" time="0.000091918">
+        </testcase>
+        <testcase classname="tests/albums-review.test.ts" name="Album reviews dataset &gt; album acdc-highway-to-hell &gt; has sections.historicalContext, sound, legacy as non-empty strings of &gt;= 200 chars" time="0.000047542">
+        </testcase>
+        <testcase classname="tests/albums-review.test.ts" name="Album reviews dataset &gt; album acdc-highway-to-hell &gt; has &gt;= 2 track highlights, each consistent with album.tracks" time="0.000079833">
+        </testcase>
+        <testcase classname="tests/albums-review.test.ts" name="Album reviews dataset &gt; album acdc-highway-to-hell &gt; has a rating with score in [1, 10] and non-empty justification" time="0.000035792">
+        </testcase>
+        <testcase classname="tests/albums-review.test.ts" name="Album reviews dataset &gt; album acdc-highway-to-hell &gt; has &gt;= 2 critic quotes, each well-formed" time="0.000103459">
+        </testcase>
+        <testcase classname="tests/albums-review.test.ts" name="Album reviews dataset &gt; album angra-temple-of-shadows &gt; has sections.historicalContext, sound, legacy as non-empty strings of &gt;= 200 chars" time="0.000048625">
+        </testcase>
+        <testcase classname="tests/albums-review.test.ts" name="Album reviews dataset &gt; album angra-temple-of-shadows &gt; has &gt;= 2 track highlights, each consistent with album.tracks" time="0.000073626">
+        </testcase>
+        <testcase classname="tests/albums-review.test.ts" name="Album reviews dataset &gt; album angra-temple-of-shadows &gt; has a rating with score in [1, 10] and non-empty justification" time="0.000043584">
+        </testcase>
+        <testcase classname="tests/albums-review.test.ts" name="Album reviews dataset &gt; album angra-temple-of-shadows &gt; has &gt;= 2 critic quotes, each well-formed" time="0.00017946">
+        </testcase>
+        <testcase classname="tests/albums-review.test.ts" name="Album reviews dataset &gt; album blind-guardian-nightfall-in-middle-earth &gt; has sections.historicalContext, sound, legacy as non-empty strings of &gt;= 200 chars" time="0.000069042">
+        </testcase>
+        <testcase classname="tests/albums-review.test.ts" name="Album reviews dataset &gt; album blind-guardian-nightfall-in-middle-earth &gt; has &gt;= 2 track highlights, each consistent with album.tracks" time="0.000098209">
+        </testcase>
+        <testcase classname="tests/albums-review.test.ts" name="Album reviews dataset &gt; album blind-guardian-nightfall-in-middle-earth &gt; has a rating with score in [1, 10] and non-empty justification" time="0.000038334">
+        </testcase>
+        <testcase classname="tests/albums-review.test.ts" name="Album reviews dataset &gt; album blind-guardian-nightfall-in-middle-earth &gt; has &gt;= 2 critic quotes, each well-formed" time="0.000094751">
+        </testcase>
+        <testcase classname="tests/albums-review.test.ts" name="Album reviews dataset &gt; album dream-theater-images-and-words &gt; has sections.historicalContext, sound, legacy as non-empty strings of &gt;= 200 chars" time="0.000049209">
+        </testcase>
+        <testcase classname="tests/albums-review.test.ts" name="Album reviews dataset &gt; album dream-theater-images-and-words &gt; has &gt;= 2 track highlights, each consistent with album.tracks" time="0.000077667">
+        </testcase>
+        <testcase classname="tests/albums-review.test.ts" name="Album reviews dataset &gt; album dream-theater-images-and-words &gt; has a rating with score in [1, 10] and non-empty justification" time="0.000036625">
+        </testcase>
+        <testcase classname="tests/albums-review.test.ts" name="Album reviews dataset &gt; album dream-theater-images-and-words &gt; has &gt;= 2 critic quotes, each well-formed" time="0.000095584">
+        </testcase>
+        <testcase classname="tests/albums-review.test.ts" name="Album reviews dataset &gt; album nightwish-once &gt; has sections.historicalContext, sound, legacy as non-empty strings of &gt;= 200 chars" time="0.000050333">
+        </testcase>
+        <testcase classname="tests/albums-review.test.ts" name="Album reviews dataset &gt; album nightwish-once &gt; has &gt;= 2 track highlights, each consistent with album.tracks" time="0.000076792">
+        </testcase>
+        <testcase classname="tests/albums-review.test.ts" name="Album reviews dataset &gt; album nightwish-once &gt; has a rating with score in [1, 10] and non-empty justification" time="0.000066792">
+        </testcase>
+        <testcase classname="tests/albums-review.test.ts" name="Album reviews dataset &gt; album nightwish-once &gt; has &gt;= 2 critic quotes, each well-formed" time="0.000100334">
+        </testcase>
+        <testcase classname="tests/albums-review.test.ts" name="Album reviews dataset &gt; album motley-crue-shout-at-the-devil &gt; has sections.historicalContext, sound, legacy as non-empty strings of &gt;= 200 chars" time="0.000046208">
+        </testcase>
+        <testcase classname="tests/albums-review.test.ts" name="Album reviews dataset &gt; album motley-crue-shout-at-the-devil &gt; has &gt;= 2 track highlights, each consistent with album.tracks" time="0.000070084">
+        </testcase>
+        <testcase classname="tests/albums-review.test.ts" name="Album reviews dataset &gt; album motley-crue-shout-at-the-devil &gt; has a rating with score in [1, 10] and non-empty justification" time="0.000033417">
+        </testcase>
+        <testcase classname="tests/albums-review.test.ts" name="Album reviews dataset &gt; album motley-crue-shout-at-the-devil &gt; has &gt;= 2 critic quotes, each well-formed" time="0.000086459">
+        </testcase>
+        <testcase classname="tests/albums-review.test.ts" name="Album reviews dataset &gt; album motley-crue-dr-feelgood &gt; has sections.historicalContext, sound, legacy as non-empty strings of &gt;= 200 chars" time="0.000044584">
+        </testcase>
+        <testcase classname="tests/albums-review.test.ts" name="Album reviews dataset &gt; album motley-crue-dr-feelgood &gt; has &gt;= 2 track highlights, each consistent with album.tracks" time="0.0000695">
+        </testcase>
+        <testcase classname="tests/albums-review.test.ts" name="Album reviews dataset &gt; album motley-crue-dr-feelgood &gt; has a rating with score in [1, 10] and non-empty justification" time="0.000032542">
+        </testcase>
+        <testcase classname="tests/albums-review.test.ts" name="Album reviews dataset &gt; album motley-crue-dr-feelgood &gt; has &gt;= 2 critic quotes, each well-formed" time="0.000085542">
+        </testcase>
+        <testcase classname="tests/albums-review.test.ts" name="Album reviews dataset &gt; album pantera-cowboys-from-hell &gt; has sections.historicalContext, sound, legacy as non-empty strings of &gt;= 200 chars" time="0.000043959">
+        </testcase>
+        <testcase classname="tests/albums-review.test.ts" name="Album reviews dataset &gt; album pantera-cowboys-from-hell &gt; has &gt;= 2 track highlights, each consistent with album.tracks" time="0.000070959">
+        </testcase>
+        <testcase classname="tests/albums-review.test.ts" name="Album reviews dataset &gt; album pantera-cowboys-from-hell &gt; has a rating with score in [1, 10] and non-empty justification" time="0.000033167">
+        </testcase>
+        <testcase classname="tests/albums-review.test.ts" name="Album reviews dataset &gt; album pantera-cowboys-from-hell &gt; has &gt;= 2 critic quotes, each well-formed" time="0.000090584">
+        </testcase>
+        <testcase classname="tests/albums-review.test.ts" name="Album reviews dataset &gt; album pantera-vulgar-display-of-power &gt; has sections.historicalContext, sound, legacy as non-empty strings of &gt;= 200 chars" time="0.000043959">
+        </testcase>
+        <testcase classname="tests/albums-review.test.ts" name="Album reviews dataset &gt; album pantera-vulgar-display-of-power &gt; has &gt;= 2 track highlights, each consistent with album.tracks" time="0.000069126">
+        </testcase>
+        <testcase classname="tests/albums-review.test.ts" name="Album reviews dataset &gt; album pantera-vulgar-display-of-power &gt; has a rating with score in [1, 10] and non-empty justification" time="0.000032917">
+        </testcase>
+        <testcase classname="tests/albums-review.test.ts" name="Album reviews dataset &gt; album pantera-vulgar-display-of-power &gt; has &gt;= 2 critic quotes, each well-formed" time="0.000131668">
+        </testcase>
+        <testcase classname="tests/albums-review.test.ts" name="Album reviews dataset &gt; aggregates at least 2 distinct outlets across all critic quotes" time="0.00005225">
+        </testcase>
+        <testcase classname="tests/albums-review.test.ts" name="GET /albums/:id includes review &gt; returns review with the expected shape for metallica-master-of-puppets" time="0.004069689">
+        </testcase>
+    </testsuite>
+    <testsuite name="tests/albums.test.ts" timestamp="2026-12-08T21:41:55.325Z" hostname="agent-fcf266a0-8db8-4823-9-c7ec0038" tests="11" failures="0" errors="0" skipped="0" time="0.043254522">
+        <testcase classname="tests/albums.test.ts" name="GET /albums &gt; returns at least 12 albums" time="0.00589699">
+        </testcase>
+        <testcase classname="tests/albums.test.ts" name="GET /albums &gt; filters by band=Iron Maiden" time="0.000405835">
+        </testcase>
+        <testcase classname="tests/albums.test.ts" name="GET /albums &gt; finds &apos;Master of Puppets&apos; via q=master" time="0.00021096">
+        </testcase>
+        <testcase classname="tests/albums.test.ts" name="GET /albums &gt; returns [] for a non-existent band without 400" time="0.00044721">
+        </testcase>
+        <testcase classname="tests/albums.test.ts" name="GET /albums &gt; filters by genre=Thrash Metal returning only thrash albums" time="0.000497794">
+        </testcase>
+        <testcase classname="tests/albums.test.ts" name="GET /albums &gt; combines genre=Heavy Metal + band=Iron Maiden returning only the 3 Iron Maiden albums" time="0.000223877">
+        </testcase>
+        <testcase classname="tests/albums.test.ts" name="GET /albums &gt; combines genre=Thrash Metal + q=Master returning only Master of Puppets" time="0.000239793">
+        </testcase>
+        <testcase classname="tests/albums.test.ts" name="GET /albums &gt; returns [] for an unknown genre" time="0.000154917">
+        </testcase>
+        <testcase classname="tests/albums.test.ts" name="GET /albums &gt; filters by band=Pantera returning the 2 albums added in iter-11" time="0.00036846">
+        </testcase>
+        <testcase classname="tests/albums.test.ts" name="GET /albums/:id &gt; returns the album for iron-maiden-number-of-the-beast" time="0.000262626">
+        </testcase>
+        <testcase classname="tests/albums.test.ts" name="GET /albums/:id &gt; returns 404 when the album does not exist" time="0.000157626">
+        </testcase>
+    </testsuite>
+    <testsuite name="tests/consoles.test.ts" timestamp="2026-12-08T21:41:55.325Z" hostname="agent-fcf266a0-8db8-4823-9-c7ec0038" tests="127" failures="0" errors="0" skipped="0" time="0.055622339">
+        <testcase classname="tests/consoles.test.ts" name="GET /consoles &gt; returns all consoles (10)" time="0.004956902">
+        </testcase>
+        <testcase classname="tests/consoles.test.ts" name="GET /consoles &gt; filters by ?q=Nintendo returning at least 3 matches (name-substring)" time="0.000629128">
+        </testcase>
+        <testcase classname="tests/consoles.test.ts" name="GET /consoles &gt; filters by ?manufacturer=Nintendo returns exactly 5" time="0.000378044">
+        </testcase>
+        <testcase classname="tests/consoles.test.ts" name="GET /consoles &gt; filters by ?generation=6 returns exactly 3 (Dreamcast, PS2, Xbox)" time="0.000515877">
+        </testcase>
+        <testcase classname="tests/consoles.test.ts" name="GET /consoles &gt; combines ?manufacturer=Sega&amp;q=Mega returns exactly 1" time="0.000194251">
+        </testcase>
+        <testcase classname="tests/consoles.test.ts" name="GET /consoles &gt; returns empty array for ?generation=99" time="0.000224918">
+        </testcase>
+        <testcase classname="tests/consoles.test.ts" name="GET /consoles &gt; rejects manufacturer longer than 50 chars with 400" time="0.000563295">
+        </testcase>
+        <testcase classname="tests/consoles.test.ts" name="GET /consoles/:id &gt; returns the console when id exists (playstation)" time="0.000342127">
+        </testcase>
+        <testcase classname="tests/consoles.test.ts" name="GET /consoles/:id &gt; GET /consoles/missing returns 404 with shape {statusCode,error,message}" time="0.000194501">
+        </testcase>
+        <testcase classname="tests/consoles.test.ts" name="dataset entry &apos;nes&apos; &gt; id is kebab-case slug without accents" time="0.000057667">
+        </testcase>
+        <testcase classname="tests/consoles.test.ts" name="dataset entry &apos;nes&apos; &gt; year is an integer in [1970, 2010]" time="0.000054875">
+        </testcase>
+        <testcase classname="tests/consoles.test.ts" name="dataset entry &apos;nes&apos; &gt; generation is an integer in [3, 7]" time="0.000037791">
+        </testcase>
+        <testcase classname="tests/consoles.test.ts" name="dataset entry &apos;nes&apos; &gt; name is a non-empty string" time="0.000031917">
+        </testcase>
+        <testcase classname="tests/consoles.test.ts" name="dataset entry &apos;nes&apos; &gt; description is &gt;= 200 chars" time="0.000029042">
+        </testcase>
+        <testcase classname="tests/consoles.test.ts" name="dataset entry &apos;nes&apos; &gt; unitsSoldM is a positive number" time="0.000029084">
+        </testcase>
+        <testcase classname="tests/consoles.test.ts" name="dataset entry &apos;nes&apos; &gt; iconicGames has between 3 and 5 entries (all non-empty strings)" time="0.000086625">
+        </testcase>
+        <testcase classname="tests/consoles.test.ts" name="dataset entry &apos;nes&apos; &gt; media is a non-empty string" time="0.000053876">
+        </testcase>
+        <testcase classname="tests/consoles.test.ts" name="dataset entry &apos;nes&apos; &gt; coverUrl starts with /covers/consoles/" time="0.000032667">
+        </testcase>
+        <testcase classname="tests/consoles.test.ts" name="dataset entry &apos;nes&apos; &gt; manufacturer is a member of CONSOLE_MANUFACTURERS" time="0.000137126">
+        </testcase>
+        <testcase classname="tests/consoles.test.ts" name="dataset entry &apos;nes&apos; &gt; generation is a member of CONSOLE_GENERATIONS" time="0.000166668">
+        </testcase>
+        <testcase classname="tests/consoles.test.ts" name="dataset entry &apos;sega-genesis&apos; &gt; id is kebab-case slug without accents" time="0.000044834">
+        </testcase>
+        <testcase classname="tests/consoles.test.ts" name="dataset entry &apos;sega-genesis&apos; &gt; year is an integer in [1970, 2010]" time="0.000035625">
+        </testcase>
+        <testcase classname="tests/consoles.test.ts" name="dataset entry &apos;sega-genesis&apos; &gt; generation is an integer in [3, 7]" time="0.000031708">
+        </testcase>
+        <testcase classname="tests/consoles.test.ts" name="dataset entry &apos;sega-genesis&apos; &gt; name is a non-empty string" time="0.00002475">
+        </testcase>
+        <testcase classname="tests/consoles.test.ts" name="dataset entry &apos;sega-genesis&apos; &gt; description is &gt;= 200 chars" time="0.000023708">
+        </testcase>
+        <testcase classname="tests/consoles.test.ts" name="dataset entry &apos;sega-genesis&apos; &gt; unitsSoldM is a positive number" time="0.00010675">
+        </testcase>
+        <testcase classname="tests/consoles.test.ts" name="dataset entry &apos;sega-genesis&apos; &gt; iconicGames has between 3 and 5 entries (all non-empty strings)" time="0.000079708">
+        </testcase>
+        <testcase classname="tests/consoles.test.ts" name="dataset entry &apos;sega-genesis&apos; &gt; media is a non-empty string" time="0.000026083">
+        </testcase>
+        <testcase classname="tests/consoles.test.ts" name="dataset entry &apos;sega-genesis&apos; &gt; coverUrl starts with /covers/consoles/" time="0.000023292">
+        </testcase>
+        <testcase classname="tests/consoles.test.ts" name="dataset entry &apos;sega-genesis&apos; &gt; manufacturer is a member of CONSOLE_MANUFACTURERS" time="0.000029208">
+        </testcase>
+        <testcase classname="tests/consoles.test.ts" name="dataset entry &apos;sega-genesis&apos; &gt; generation is a member of CONSOLE_GENERATIONS" time="0.000026959">
+        </testcase>
+        <testcase classname="tests/consoles.test.ts" name="dataset entry &apos;game-boy&apos; &gt; id is kebab-case slug without accents" time="0.000019584">
+        </testcase>
+        <testcase classname="tests/consoles.test.ts" name="dataset entry &apos;game-boy&apos; &gt; year is an integer in [1970, 2010]" time="0.00003425">
+        </testcase>
+        <testcase classname="tests/consoles.test.ts" name="dataset entry &apos;game-boy&apos; &gt; generation is an integer in [3, 7]" time="0.000028583">
+        </testcase>
+        <testcase classname="tests/consoles.test.ts" name="dataset entry &apos;game-boy&apos; &gt; name is a non-empty string" time="0.000027333">
+        </testcase>
+        <testcase classname="tests/consoles.test.ts" name="dataset entry &apos;game-boy&apos; &gt; description is &gt;= 200 chars" time="0.000022125">
+        </testcase>
+        <testcase classname="tests/consoles.test.ts" name="dataset entry &apos;game-boy&apos; &gt; unitsSoldM is a positive number" time="0.000022583">
+        </testcase>
+        <testcase classname="tests/consoles.test.ts" name="dataset entry &apos;game-boy&apos; &gt; iconicGames has between 3 and 5 entries (all non-empty strings)" time="0.000066834">
+        </testcase>
+        <testcase classname="tests/consoles.test.ts" name="dataset entry &apos;game-boy&apos; &gt; media is a non-empty string" time="0.000022042">
+        </testcase>
+        <testcase classname="tests/consoles.test.ts" name="dataset entry &apos;game-boy&apos; &gt; coverUrl starts with /covers/consoles/" time="0.000021251">
+        </testcase>
+        <testcase classname="tests/consoles.test.ts" name="dataset entry &apos;game-boy&apos; &gt; manufacturer is a member of CONSOLE_MANUFACTURERS" time="0.000025416">
+        </testcase>
+        <testcase classname="tests/consoles.test.ts" name="dataset entry &apos;game-boy&apos; &gt; generation is a member of CONSOLE_GENERATIONS" time="0.000028417">
+        </testcase>
+        <testcase classname="tests/consoles.test.ts" name="dataset entry &apos;snes&apos; &gt; id is kebab-case slug without accents" time="0.000023833">
+        </testcase>
+        <testcase classname="tests/consoles.test.ts" name="dataset entry &apos;snes&apos; &gt; year is an integer in [1970, 2010]" time="0.000053375">
+        </testcase>
+        <testcase classname="tests/consoles.test.ts" name="dataset entry &apos;snes&apos; &gt; generation is an integer in [3, 7]" time="0.000038917">
+        </testcase>
+        <testcase classname="tests/consoles.test.ts" name="dataset entry &apos;snes&apos; &gt; name is a non-empty string" time="0.000033834">
+        </testcase>
+        <testcase classname="tests/consoles.test.ts" name="dataset entry &apos;snes&apos; &gt; description is &gt;= 200 chars" time="0.000038251">
+        </testcase>
+        <testcase classname="tests/consoles.test.ts" name="dataset entry &apos;snes&apos; &gt; unitsSoldM is a positive number" time="0.000024125">
+        </testcase>
+        <testcase classname="tests/consoles.test.ts" name="dataset entry &apos;snes&apos; &gt; iconicGames has between 3 and 5 entries (all non-empty strings)" time="0.00007025">
+        </testcase>
+        <testcase classname="tests/consoles.test.ts" name="dataset entry &apos;snes&apos; &gt; media is a non-empty string" time="0.000025125">
+        </testcase>
+        <testcase classname="tests/consoles.test.ts" name="dataset entry &apos;snes&apos; &gt; coverUrl starts with /covers/consoles/" time="0.00002225">
+        </testcase>
+        <testcase classname="tests/consoles.test.ts" name="dataset entry &apos;snes&apos; &gt; manufacturer is a member of CONSOLE_MANUFACTURERS" time="0.000028417">
+        </testcase>
+        <testcase classname="tests/consoles.test.ts" name="dataset entry &apos;snes&apos; &gt; generation is a member of CONSOLE_GENERATIONS" time="0.000026375">
+        </testcase>
+        <testcase classname="tests/consoles.test.ts" name="dataset entry &apos;playstation&apos; &gt; id is kebab-case slug without accents" time="0.000030584">
+        </testcase>
+        <testcase classname="tests/consoles.test.ts" name="dataset entry &apos;playstation&apos; &gt; year is an integer in [1970, 2010]" time="0.000030667">
+        </testcase>
+        <testcase classname="tests/consoles.test.ts" name="dataset entry &apos;playstation&apos; &gt; generation is an integer in [3, 7]" time="0.000030208">
+        </testcase>
+        <testcase classname="tests/consoles.test.ts" name="dataset entry &apos;playstation&apos; &gt; name is a non-empty string" time="0.000023125">
+        </testcase>
+        <testcase classname="tests/consoles.test.ts" name="dataset entry &apos;playstation&apos; &gt; description is &gt;= 200 chars" time="0.000023917">
+        </testcase>
+        <testcase classname="tests/consoles.test.ts" name="dataset entry &apos;playstation&apos; &gt; unitsSoldM is a positive number" time="0.00002375">
+        </testcase>
+        <testcase classname="tests/consoles.test.ts" name="dataset entry &apos;playstation&apos; &gt; iconicGames has between 3 and 5 entries (all non-empty strings)" time="0.000061917">
+        </testcase>
+        <testcase classname="tests/consoles.test.ts" name="dataset entry &apos;playstation&apos; &gt; media is a non-empty string" time="0.000022501">
+        </testcase>
+        <testcase classname="tests/consoles.test.ts" name="dataset entry &apos;playstation&apos; &gt; coverUrl starts with /covers/consoles/" time="0.000029167">
+        </testcase>
+        <testcase classname="tests/consoles.test.ts" name="dataset entry &apos;playstation&apos; &gt; manufacturer is a member of CONSOLE_MANUFACTURERS" time="0.000023959">
+        </testcase>
+        <testcase classname="tests/consoles.test.ts" name="dataset entry &apos;playstation&apos; &gt; generation is a member of CONSOLE_GENERATIONS" time="0.000033792">
+        </testcase>
+        <testcase classname="tests/consoles.test.ts" name="dataset entry &apos;nintendo-64&apos; &gt; id is kebab-case slug without accents" time="0.000019792">
+        </testcase>
+        <testcase classname="tests/consoles.test.ts" name="dataset entry &apos;nintendo-64&apos; &gt; year is an integer in [1970, 2010]" time="0.000027167">
+        </testcase>
+        <testcase classname="tests/consoles.test.ts" name="dataset entry &apos;nintendo-64&apos; &gt; generation is an integer in [3, 7]" time="0.000026333">
+        </testcase>
+        <testcase classname="tests/consoles.test.ts" name="dataset entry &apos;nintendo-64&apos; &gt; name is a non-empty string" time="0.000021042">
+        </testcase>
+        <testcase classname="tests/consoles.test.ts" name="dataset entry &apos;nintendo-64&apos; &gt; description is &gt;= 200 chars" time="0.000020875">
+        </testcase>
+        <testcase classname="tests/consoles.test.ts" name="dataset entry &apos;nintendo-64&apos; &gt; unitsSoldM is a positive number" time="0.000020458">
+        </testcase>
+        <testcase classname="tests/consoles.test.ts" name="dataset entry &apos;nintendo-64&apos; &gt; iconicGames has between 3 and 5 entries (all non-empty strings)" time="0.000064667">
+        </testcase>
+        <testcase classname="tests/consoles.test.ts" name="dataset entry &apos;nintendo-64&apos; &gt; media is a non-empty string" time="0.000057417">
+        </testcase>
+        <testcase classname="tests/consoles.test.ts" name="dataset entry &apos;nintendo-64&apos; &gt; coverUrl starts with /covers/consoles/" time="0.000031334">
+        </testcase>
+        <testcase classname="tests/consoles.test.ts" name="dataset entry &apos;nintendo-64&apos; &gt; manufacturer is a member of CONSOLE_MANUFACTURERS" time="0.000027667">
+        </testcase>
+        <testcase classname="tests/consoles.test.ts" name="dataset entry &apos;nintendo-64&apos; &gt; generation is a member of CONSOLE_GENERATIONS" time="0.000042083">
+        </testcase>
+        <testcase classname="tests/consoles.test.ts" name="dataset entry &apos;dreamcast&apos; &gt; id is kebab-case slug without accents" time="0.000021375">
+        </testcase>
+        <testcase classname="tests/consoles.test.ts" name="dataset entry &apos;dreamcast&apos; &gt; year is an integer in [1970, 2010]" time="0.000028792">
+        </testcase>
+        <testcase classname="tests/consoles.test.ts" name="dataset entry &apos;dreamcast&apos; &gt; generation is an integer in [3, 7]" time="0.000027751">
+        </testcase>
+        <testcase classname="tests/consoles.test.ts" name="dataset entry &apos;dreamcast&apos; &gt; name is a non-empty string" time="0.000022542">
+        </testcase>
+        <testcase classname="tests/consoles.test.ts" name="dataset entry &apos;dreamcast&apos; &gt; description is &gt;= 200 chars" time="0.000022">
+        </testcase>
+        <testcase classname="tests/consoles.test.ts" name="dataset entry &apos;dreamcast&apos; &gt; unitsSoldM is a positive number" time="0.000023666">
+        </testcase>
+        <testcase classname="tests/consoles.test.ts" name="dataset entry &apos;dreamcast&apos; &gt; iconicGames has between 3 and 5 entries (all non-empty strings)" time="0.000066709">
+        </testcase>
+        <testcase classname="tests/consoles.test.ts" name="dataset entry &apos;dreamcast&apos; &gt; media is a non-empty string" time="0.000021291">
+        </testcase>
+        <testcase classname="tests/consoles.test.ts" name="dataset entry &apos;dreamcast&apos; &gt; coverUrl starts with /covers/consoles/" time="0.000021">
+        </testcase>
+        <testcase classname="tests/consoles.test.ts" name="dataset entry &apos;dreamcast&apos; &gt; manufacturer is a member of CONSOLE_MANUFACTURERS" time="0.000032958">
+        </testcase>
+        <testcase classname="tests/consoles.test.ts" name="dataset entry &apos;dreamcast&apos; &gt; generation is a member of CONSOLE_GENERATIONS" time="0.000026376">
+        </testcase>
+        <testcase classname="tests/consoles.test.ts" name="dataset entry &apos;playstation-2&apos; &gt; id is kebab-case slug without accents" time="0.000019458">
+        </testcase>
+        <testcase classname="tests/consoles.test.ts" name="dataset entry &apos;playstation-2&apos; &gt; year is an integer in [1970, 2010]" time="0.000027542">
+        </testcase>
+        <testcase classname="tests/consoles.test.ts" name="dataset entry &apos;playstation-2&apos; &gt; generation is an integer in [3, 7]" time="0.000026333">
+        </testcase>
+        <testcase classname="tests/consoles.test.ts" name="dataset entry &apos;playstation-2&apos; &gt; name is a non-empty string" time="0.000021167">
+        </testcase>
+        <testcase classname="tests/consoles.test.ts" name="dataset entry &apos;playstation-2&apos; &gt; description is &gt;= 200 chars" time="0.000021167">
+        </testcase>
+        <testcase classname="tests/consoles.test.ts" name="dataset entry &apos;playstation-2&apos; &gt; unitsSoldM is a positive number" time="0.000020916">
+        </testcase>
+        <testcase classname="tests/consoles.test.ts" name="dataset entry &apos;playstation-2&apos; &gt; iconicGames has between 3 and 5 entries (all non-empty strings)" time="0.000063792">
+        </testcase>
+        <testcase classname="tests/consoles.test.ts" name="dataset entry &apos;playstation-2&apos; &gt; media is a non-empty string" time="0.00002225">
+        </testcase>
+        <testcase classname="tests/consoles.test.ts" name="dataset entry &apos;playstation-2&apos; &gt; coverUrl starts with /covers/consoles/" time="0.000024666">
+        </testcase>
+        <testcase classname="tests/consoles.test.ts" name="dataset entry &apos;playstation-2&apos; &gt; manufacturer is a member of CONSOLE_MANUFACTURERS" time="0.000023458">
+        </testcase>
+        <testcase classname="tests/consoles.test.ts" name="dataset entry &apos;playstation-2&apos; &gt; generation is a member of CONSOLE_GENERATIONS" time="0.000021917">
+        </testcase>
+        <testcase classname="tests/consoles.test.ts" name="dataset entry &apos;xbox&apos; &gt; id is kebab-case slug without accents" time="0.000017959">
+        </testcase>
+        <testcase classname="tests/consoles.test.ts" name="dataset entry &apos;xbox&apos; &gt; year is an integer in [1970, 2010]" time="0.000025042">
+        </testcase>
+        <testcase classname="tests/consoles.test.ts" name="dataset entry &apos;xbox&apos; &gt; generation is an integer in [3, 7]" time="0.000023834">
+        </testcase>
+        <testcase classname="tests/consoles.test.ts" name="dataset entry &apos;xbox&apos; &gt; name is a non-empty string" time="0.000019334">
+        </testcase>
+        <testcase classname="tests/consoles.test.ts" name="dataset entry &apos;xbox&apos; &gt; description is &gt;= 200 chars" time="0.000019751">
+        </testcase>
+        <testcase classname="tests/consoles.test.ts" name="dataset entry &apos;xbox&apos; &gt; unitsSoldM is a positive number" time="0.000020667">
+        </testcase>
+        <testcase classname="tests/consoles.test.ts" name="dataset entry &apos;xbox&apos; &gt; iconicGames has between 3 and 5 entries (all non-empty strings)" time="0.000056167">
+        </testcase>
+        <testcase classname="tests/consoles.test.ts" name="dataset entry &apos;xbox&apos; &gt; media is a non-empty string" time="0.000053417">
+        </testcase>
+        <testcase classname="tests/consoles.test.ts" name="dataset entry &apos;xbox&apos; &gt; coverUrl starts with /covers/consoles/" time="0.000029084">
+        </testcase>
+        <testcase classname="tests/consoles.test.ts" name="dataset entry &apos;xbox&apos; &gt; manufacturer is a member of CONSOLE_MANUFACTURERS" time="0.000026167">
+        </testcase>
+        <testcase classname="tests/consoles.test.ts" name="dataset entry &apos;xbox&apos; &gt; generation is a member of CONSOLE_GENERATIONS" time="0.000023875">
+        </testcase>
+        <testcase classname="tests/consoles.test.ts" name="dataset entry &apos;wii&apos; &gt; id is kebab-case slug without accents" time="0.000019626">
+        </testcase>
+        <testcase classname="tests/consoles.test.ts" name="dataset entry &apos;wii&apos; &gt; year is an integer in [1970, 2010]" time="0.001033297">
+        </testcase>
+        <testcase classname="tests/consoles.test.ts" name="dataset entry &apos;wii&apos; &gt; generation is an integer in [3, 7]" time="0.000026917">
+        </testcase>
+        <testcase classname="tests/consoles.test.ts" name="dataset entry &apos;wii&apos; &gt; name is a non-empty string" time="0.000024">
+        </testcase>
+        <testcase classname="tests/consoles.test.ts" name="dataset entry &apos;wii&apos; &gt; description is &gt;= 200 chars" time="0.000023667">
+        </testcase>
+        <testcase classname="tests/consoles.test.ts" name="dataset entry &apos;wii&apos; &gt; unitsSoldM is a positive number" time="0.000019917">
+        </testcase>
+        <testcase classname="tests/consoles.test.ts" name="dataset entry &apos;wii&apos; &gt; iconicGames has between 3 and 5 entries (all non-empty strings)" time="0.000054751">
+        </testcase>
+        <testcase classname="tests/consoles.test.ts" name="dataset entry &apos;wii&apos; &gt; media is a non-empty string" time="0.000021208">
+        </testcase>
+        <testcase classname="tests/consoles.test.ts" name="dataset entry &apos;wii&apos; &gt; coverUrl starts with /covers/consoles/" time="0.000068251">
+        </testcase>
+        <testcase classname="tests/consoles.test.ts" name="dataset entry &apos;wii&apos; &gt; manufacturer is a member of CONSOLE_MANUFACTURERS" time="0.000028792">
+        </testcase>
+        <testcase classname="tests/consoles.test.ts" name="dataset entry &apos;wii&apos; &gt; generation is a member of CONSOLE_GENERATIONS" time="0.000025875">
+        </testcase>
+        <testcase classname="tests/consoles.test.ts" name="CONSOLE_MANUFACTURERS &gt; is sorted alphabetically" time="0.000041751">
+        </testcase>
+        <testcase classname="tests/consoles.test.ts" name="CONSOLE_MANUFACTURERS &gt; has no duplicates" time="0.000028792">
+        </testcase>
+        <testcase classname="tests/consoles.test.ts" name="CONSOLE_MANUFACTURERS &gt; covers every console&apos;s manufacturer" time="0.000065834">
+        </testcase>
+        <testcase classname="tests/consoles.test.ts" name="CONSOLE_GENERATIONS &gt; is sorted ascending" time="0.000063625">
+        </testcase>
+        <testcase classname="tests/consoles.test.ts" name="CONSOLE_GENERATIONS &gt; has no duplicates" time="0.000029667">
+        </testcase>
+        <testcase classname="tests/consoles.test.ts" name="CONSOLE_GENERATIONS &gt; covers every console&apos;s generation" time="0.000065376">
+        </testcase>
+        <testcase classname="tests/consoles.test.ts" name="dataset size &gt; contains exactly 10 consoles" time="0.000128626">
+        </testcase>
+        <testcase classname="tests/consoles.test.ts" name="dataset size &gt; consoles-dataset has exactly 10 entries (id-named test for acceptance criteria)" time="0.000043959">
+        </testcase>
+    </testsuite>
+    <testsuite name="tests/games.test.ts" timestamp="2026-12-08T21:41:55.332Z" hostname="agent-fcf266a0-8db8-4823-9-c7ec0038" tests="190" failures="0" errors="0" skipped="0" time="0.051908777">
+        <testcase classname="tests/games.test.ts" name="GET /games &gt; returns all games" time="0.00460065">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="GET /games &gt; includes the 6 Commodore 64 entries added in iter-11" time="0.000770712">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="GET /games &gt; filters by ?q= substring case-insensitive (q=knight returns Knight Lore)" time="0.000298835">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="GET /games &gt; filters by ?genre= exact match (genre=Aventura isométrica)" time="0.000304627">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="GET /games &gt; combines q and genre (q=knight&amp;genre=Aventura isométrica returns only Knight Lore)" time="0.000207918">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="GET /games &gt; returns empty array for unknown genre" time="0.00033296">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="GET /games &gt; rejects genre longer than 50 chars with 400" time="0.000382252">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="GET /games/:id &gt; returns the game when id exists (knight-lore)" time="0.000253043">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="GET /games/:id &gt; GET /games/missing returns 404 with shape {statusCode,error,message}" time="0.000196626">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="dataset entry &apos;renegade&apos; &gt; id is kebab-case slug without accents" time="0.000050792">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="dataset entry &apos;renegade&apos; &gt; year is an integer between 1984 and 1995" time="0.000052334">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="dataset entry &apos;renegade&apos; &gt; system matches CPC regex" time="0.000039708">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="dataset entry &apos;renegade&apos; &gt; title is a non-empty string" time="0.00003375">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="dataset entry &apos;renegade&apos; &gt; developer and publisher are non-empty strings" time="0.000044417">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="dataset entry &apos;renegade&apos; &gt; description is &gt;= 200 chars" time="0.000073917">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="dataset entry &apos;renegade&apos; &gt; coverUrl starts with /covers/games/" time="0.000041209">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="dataset entry &apos;renegade&apos; &gt; quotes length is in [1, 2]" time="0.000048917">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="dataset entry &apos;renegade&apos; &gt; each quote has outlet, year in [1984,1995] and non-empty quote" time="0.000076">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="dataset entry &apos;renegade&apos; &gt; each quote.url is undefined or starts with https://" time="0.000023">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="dataset entry &apos;renegade&apos; &gt; genre is a member of GAME_GENRES" time="0.000089625">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="dataset entry &apos;knight-lore&apos; &gt; id is kebab-case slug without accents" time="0.000033125">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="dataset entry &apos;knight-lore&apos; &gt; year is an integer between 1984 and 1995" time="0.000032209">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="dataset entry &apos;knight-lore&apos; &gt; system matches CPC regex" time="0.000033375">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="dataset entry &apos;knight-lore&apos; &gt; title is a non-empty string" time="0.000025292">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="dataset entry &apos;knight-lore&apos; &gt; developer and publisher are non-empty strings" time="0.000035292">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="dataset entry &apos;knight-lore&apos; &gt; description is &gt;= 200 chars" time="0.000025125">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="dataset entry &apos;knight-lore&apos; &gt; coverUrl starts with /covers/games/" time="0.000024">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="dataset entry &apos;knight-lore&apos; &gt; quotes length is in [1, 2]" time="0.000030001">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="dataset entry &apos;knight-lore&apos; &gt; each quote has outlet, year in [1984,1995] and non-empty quote" time="0.000099417">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="dataset entry &apos;knight-lore&apos; &gt; each quote.url is undefined or starts with https://" time="0.000012542">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="dataset entry &apos;knight-lore&apos; &gt; genre is a member of GAME_GENRES" time="0.000027292">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="dataset entry &apos;chase-hq&apos; &gt; id is kebab-case slug without accents" time="0.000022083">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="dataset entry &apos;chase-hq&apos; &gt; year is an integer between 1984 and 1995" time="0.000030375">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="dataset entry &apos;chase-hq&apos; &gt; system matches CPC regex" time="0.000018209">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="dataset entry &apos;chase-hq&apos; &gt; title is a non-empty string" time="0.000023459">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="dataset entry &apos;chase-hq&apos; &gt; developer and publisher are non-empty strings" time="0.000035167">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="dataset entry &apos;chase-hq&apos; &gt; description is &gt;= 200 chars" time="0.000023209">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="dataset entry &apos;chase-hq&apos; &gt; coverUrl starts with /covers/games/" time="0.000022667">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="dataset entry &apos;chase-hq&apos; &gt; quotes length is in [1, 2]" time="0.000029">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="dataset entry &apos;chase-hq&apos; &gt; each quote has outlet, year in [1984,1995] and non-empty quote" time="0.000055875">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="dataset entry &apos;chase-hq&apos; &gt; each quote.url is undefined or starts with https://" time="0.000017">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="dataset entry &apos;chase-hq&apos; &gt; genre is a member of GAME_GENRES" time="0.000027458">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="dataset entry &apos;operation-wolf&apos; &gt; id is kebab-case slug without accents" time="0.000027958">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="dataset entry &apos;operation-wolf&apos; &gt; year is an integer between 1984 and 1995" time="0.000031292">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="dataset entry &apos;operation-wolf&apos; &gt; system matches CPC regex" time="0.000019208">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="dataset entry &apos;operation-wolf&apos; &gt; title is a non-empty string" time="0.000023625">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="dataset entry &apos;operation-wolf&apos; &gt; developer and publisher are non-empty strings" time="0.000044458">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="dataset entry &apos;operation-wolf&apos; &gt; description is &gt;= 200 chars" time="0.000023875">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="dataset entry &apos;operation-wolf&apos; &gt; coverUrl starts with /covers/games/" time="0.000023459">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="dataset entry &apos;operation-wolf&apos; &gt; quotes length is in [1, 2]" time="0.000031083">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="dataset entry &apos;operation-wolf&apos; &gt; each quote has outlet, year in [1984,1995] and non-empty quote" time="0.000056208">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="dataset entry &apos;operation-wolf&apos; &gt; each quote.url is undefined or starts with https://" time="0.000012417">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="dataset entry &apos;operation-wolf&apos; &gt; genre is a member of GAME_GENRES" time="0.000034083">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="dataset entry &apos;head-over-heels&apos; &gt; id is kebab-case slug without accents" time="0.000046">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="dataset entry &apos;head-over-heels&apos; &gt; year is an integer between 1984 and 1995" time="0.000047834">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="dataset entry &apos;head-over-heels&apos; &gt; system matches CPC regex" time="0.000025375">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="dataset entry &apos;head-over-heels&apos; &gt; title is a non-empty string" time="0.000041792">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="dataset entry &apos;head-over-heels&apos; &gt; developer and publisher are non-empty strings" time="0.000034042">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="dataset entry &apos;head-over-heels&apos; &gt; description is &gt;= 200 chars" time="0.000023292">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="dataset entry &apos;head-over-heels&apos; &gt; coverUrl starts with /covers/games/" time="0.000022625">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="dataset entry &apos;head-over-heels&apos; &gt; quotes length is in [1, 2]" time="0.000029334">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="dataset entry &apos;head-over-heels&apos; &gt; each quote has outlet, year in [1984,1995] and non-empty quote" time="0.000089459">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="dataset entry &apos;head-over-heels&apos; &gt; each quote.url is undefined or starts with https://" time="0.000012917">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="dataset entry &apos;head-over-heels&apos; &gt; genre is a member of GAME_GENRES" time="0.000026125">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="dataset entry &apos;boulder-dash&apos; &gt; id is kebab-case slug without accents" time="0.000020125">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="dataset entry &apos;boulder-dash&apos; &gt; year is an integer between 1984 and 1995" time="0.000028333">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="dataset entry &apos;boulder-dash&apos; &gt; system matches CPC regex" time="0.000017625">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="dataset entry &apos;boulder-dash&apos; &gt; title is a non-empty string" time="0.000022584">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="dataset entry &apos;boulder-dash&apos; &gt; developer and publisher are non-empty strings" time="0.000032667">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="dataset entry &apos;boulder-dash&apos; &gt; description is &gt;= 200 chars" time="0.00002175">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="dataset entry &apos;boulder-dash&apos; &gt; coverUrl starts with /covers/games/" time="0.000030334">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="dataset entry &apos;boulder-dash&apos; &gt; quotes length is in [1, 2]" time="0.000027959">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="dataset entry &apos;boulder-dash&apos; &gt; each quote has outlet, year in [1984,1995] and non-empty quote" time="0.000052292">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="dataset entry &apos;boulder-dash&apos; &gt; each quote.url is undefined or starts with https://" time="0.000012042">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="dataset entry &apos;boulder-dash&apos; &gt; genre is a member of GAME_GENRES" time="0.000025042">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="dataset entry &apos;elite&apos; &gt; id is kebab-case slug without accents" time="0.000027375">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="dataset entry &apos;elite&apos; &gt; year is an integer between 1984 and 1995" time="0.000028916">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="dataset entry &apos;elite&apos; &gt; system matches CPC regex" time="0.000018292">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="dataset entry &apos;elite&apos; &gt; title is a non-empty string" time="0.000023333">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="dataset entry &apos;elite&apos; &gt; developer and publisher are non-empty strings" time="0.000031625">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="dataset entry &apos;elite&apos; &gt; description is &gt;= 200 chars" time="0.000022334">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="dataset entry &apos;elite&apos; &gt; coverUrl starts with /covers/games/" time="0.00002175">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="dataset entry &apos;elite&apos; &gt; quotes length is in [1, 2]" time="0.00002675">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="dataset entry &apos;elite&apos; &gt; each quote has outlet, year in [1984,1995] and non-empty quote" time="0.000091">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="dataset entry &apos;elite&apos; &gt; each quote.url is undefined or starts with https://" time="0.000012083">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="dataset entry &apos;elite&apos; &gt; genre is a member of GAME_GENRES" time="0.000025417">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="dataset entry &apos;la-abadia-del-crimen&apos; &gt; id is kebab-case slug without accents" time="0.000018541">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="dataset entry &apos;la-abadia-del-crimen&apos; &gt; year is an integer between 1984 and 1995" time="0.000035">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="dataset entry &apos;la-abadia-del-crimen&apos; &gt; system matches CPC regex" time="0.000016958">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="dataset entry &apos;la-abadia-del-crimen&apos; &gt; title is a non-empty string" time="0.000022375">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="dataset entry &apos;la-abadia-del-crimen&apos; &gt; developer and publisher are non-empty strings" time="0.000032666">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="dataset entry &apos;la-abadia-del-crimen&apos; &gt; description is &gt;= 200 chars" time="0.00002275">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="dataset entry &apos;la-abadia-del-crimen&apos; &gt; coverUrl starts with /covers/games/" time="0.000032084">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="dataset entry &apos;la-abadia-del-crimen&apos; &gt; quotes length is in [1, 2]" time="0.001124631">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="dataset entry &apos;la-abadia-del-crimen&apos; &gt; each quote has outlet, year in [1984,1995] and non-empty quote" time="0.000054917">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="dataset entry &apos;la-abadia-del-crimen&apos; &gt; each quote.url is undefined or starts with https://" time="0.000015708">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="dataset entry &apos;la-abadia-del-crimen&apos; &gt; genre is a member of GAME_GENRES" time="0.000028459">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="dataset entry &apos;dizzy&apos; &gt; id is kebab-case slug without accents" time="0.000019625">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="dataset entry &apos;dizzy&apos; &gt; year is an integer between 1984 and 1995" time="0.000026501">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="dataset entry &apos;dizzy&apos; &gt; system matches CPC regex" time="0.000023458">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="dataset entry &apos;dizzy&apos; &gt; title is a non-empty string" time="0.000022625">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="dataset entry &apos;dizzy&apos; &gt; developer and publisher are non-empty strings" time="0.000028709">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="dataset entry &apos;dizzy&apos; &gt; description is &gt;= 200 chars" time="0.000024416">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="dataset entry &apos;dizzy&apos; &gt; coverUrl starts with /covers/games/" time="0.000020542">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="dataset entry &apos;dizzy&apos; &gt; quotes length is in [1, 2]" time="0.000025">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="dataset entry &apos;dizzy&apos; &gt; each quote has outlet, year in [1984,1995] and non-empty quote" time="0.000076459">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="dataset entry &apos;dizzy&apos; &gt; each quote.url is undefined or starts with https://" time="0.000012417">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="dataset entry &apos;dizzy&apos; &gt; genre is a member of GAME_GENRES" time="0.000024291">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="dataset entry &apos;r-type&apos; &gt; id is kebab-case slug without accents" time="0.0000195">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="dataset entry &apos;r-type&apos; &gt; year is an integer between 1984 and 1995" time="0.000025959">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="dataset entry &apos;r-type&apos; &gt; system matches CPC regex" time="0.000016541">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="dataset entry &apos;r-type&apos; &gt; title is a non-empty string" time="0.000021375">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="dataset entry &apos;r-type&apos; &gt; developer and publisher are non-empty strings" time="0.000028708">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="dataset entry &apos;r-type&apos; &gt; description is &gt;= 200 chars" time="0.000020959">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="dataset entry &apos;r-type&apos; &gt; coverUrl starts with /covers/games/" time="0.000020167">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="dataset entry &apos;r-type&apos; &gt; quotes length is in [1, 2]" time="0.000027041">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="dataset entry &apos;r-type&apos; &gt; each quote has outlet, year in [1984,1995] and non-empty quote" time="0.000123043">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="dataset entry &apos;r-type&apos; &gt; each quote.url is undefined or starts with https://" time="0.000014042">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="dataset entry &apos;r-type&apos; &gt; genre is a member of GAME_GENRES" time="0.000027792">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="dataset entry &apos;the-last-ninja&apos; &gt; id is kebab-case slug without accents" time="0.000028958">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="dataset entry &apos;the-last-ninja&apos; &gt; year is an integer between 1984 and 1995" time="0.000027084">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="dataset entry &apos;the-last-ninja&apos; &gt; system matches CPC regex" time="0.000017375">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="dataset entry &apos;the-last-ninja&apos; &gt; title is a non-empty string" time="0.000043959">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="dataset entry &apos;the-last-ninja&apos; &gt; developer and publisher are non-empty strings" time="0.000032251">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="dataset entry &apos;the-last-ninja&apos; &gt; description is &gt;= 200 chars" time="0.000021">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="dataset entry &apos;the-last-ninja&apos; &gt; coverUrl starts with /covers/games/" time="0.000019875">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="dataset entry &apos;the-last-ninja&apos; &gt; quotes length is in [1, 2]" time="0.000024167">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="dataset entry &apos;the-last-ninja&apos; &gt; each quote has outlet, year in [1984,1995] and non-empty quote" time="0.000076125">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="dataset entry &apos;the-last-ninja&apos; &gt; each quote.url is undefined or starts with https://" time="0.0000125">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="dataset entry &apos;the-last-ninja&apos; &gt; genre is a member of GAME_GENRES" time="0.000023792">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="dataset entry &apos;impossible-mission&apos; &gt; id is kebab-case slug without accents" time="0.000024">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="dataset entry &apos;impossible-mission&apos; &gt; year is an integer between 1984 and 1995" time="0.000025959">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="dataset entry &apos;impossible-mission&apos; &gt; system matches CPC regex" time="0.000016541">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="dataset entry &apos;impossible-mission&apos; &gt; title is a non-empty string" time="0.000020208">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="dataset entry &apos;impossible-mission&apos; &gt; developer and publisher are non-empty strings" time="0.000027917">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="dataset entry &apos;impossible-mission&apos; &gt; description is &gt;= 200 chars" time="0.000019833">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="dataset entry &apos;impossible-mission&apos; &gt; coverUrl starts with /covers/games/" time="0.000019458">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="dataset entry &apos;impossible-mission&apos; &gt; quotes length is in [1, 2]" time="0.000023667">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="dataset entry &apos;impossible-mission&apos; &gt; each quote has outlet, year in [1984,1995] and non-empty quote" time="0.000075125">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="dataset entry &apos;impossible-mission&apos; &gt; each quote.url is undefined or starts with https://" time="0.000011458">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="dataset entry &apos;impossible-mission&apos; &gt; genre is a member of GAME_GENRES" time="0.000023167">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="dataset entry &apos;maniac-mansion&apos; &gt; id is kebab-case slug without accents" time="0.000018458">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="dataset entry &apos;maniac-mansion&apos; &gt; year is an integer between 1984 and 1995" time="0.000027042">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="dataset entry &apos;maniac-mansion&apos; &gt; system matches CPC regex" time="0.000016458">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="dataset entry &apos;maniac-mansion&apos; &gt; title is a non-empty string" time="0.000020083">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="dataset entry &apos;maniac-mansion&apos; &gt; developer and publisher are non-empty strings" time="0.000027376">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="dataset entry &apos;maniac-mansion&apos; &gt; description is &gt;= 200 chars" time="0.00001975">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="dataset entry &apos;maniac-mansion&apos; &gt; coverUrl starts with /covers/games/" time="0.000019542">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="dataset entry &apos;maniac-mansion&apos; &gt; quotes length is in [1, 2]" time="0.000023334">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="dataset entry &apos;maniac-mansion&apos; &gt; each quote has outlet, year in [1984,1995] and non-empty quote" time="0.000074709">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="dataset entry &apos;maniac-mansion&apos; &gt; each quote.url is undefined or starts with https://" time="0.000011708">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="dataset entry &apos;maniac-mansion&apos; &gt; genre is a member of GAME_GENRES" time="0.0000225">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="dataset entry &apos;ik-plus&apos; &gt; id is kebab-case slug without accents" time="0.000017208">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="dataset entry &apos;ik-plus&apos; &gt; year is an integer between 1984 and 1995" time="0.000024625">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="dataset entry &apos;ik-plus&apos; &gt; system matches CPC regex" time="0.000016251">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="dataset entry &apos;ik-plus&apos; &gt; title is a non-empty string" time="0.00001975">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="dataset entry &apos;ik-plus&apos; &gt; developer and publisher are non-empty strings" time="0.000028042">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="dataset entry &apos;ik-plus&apos; &gt; description is &gt;= 200 chars" time="0.000019125">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="dataset entry &apos;ik-plus&apos; &gt; coverUrl starts with /covers/games/" time="0.000019208">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="dataset entry &apos;ik-plus&apos; &gt; quotes length is in [1, 2]" time="0.000023458">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="dataset entry &apos;ik-plus&apos; &gt; each quote has outlet, year in [1984,1995] and non-empty quote" time="0.000074">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="dataset entry &apos;ik-plus&apos; &gt; each quote.url is undefined or starts with https://" time="0.000011625">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="dataset entry &apos;ik-plus&apos; &gt; genre is a member of GAME_GENRES" time="0.000021459">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="dataset entry &apos;wizball&apos; &gt; id is kebab-case slug without accents" time="0.000018209">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="dataset entry &apos;wizball&apos; &gt; year is an integer between 1984 and 1995" time="0.000024209">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="dataset entry &apos;wizball&apos; &gt; system matches CPC regex" time="0.000015542">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="dataset entry &apos;wizball&apos; &gt; title is a non-empty string" time="0.000019958">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="dataset entry &apos;wizball&apos; &gt; developer and publisher are non-empty strings" time="0.00003175">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="dataset entry &apos;wizball&apos; &gt; description is &gt;= 200 chars" time="0.000019501">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="dataset entry &apos;wizball&apos; &gt; coverUrl starts with /covers/games/" time="0.000019667">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="dataset entry &apos;wizball&apos; &gt; quotes length is in [1, 2]" time="0.000023084">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="dataset entry &apos;wizball&apos; &gt; each quote has outlet, year in [1984,1995] and non-empty quote" time="0.000115543">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="dataset entry &apos;wizball&apos; &gt; each quote.url is undefined or starts with https://" time="0.000014208">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="dataset entry &apos;wizball&apos; &gt; genre is a member of GAME_GENRES" time="0.000025">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="dataset entry &apos;turrican&apos; &gt; id is kebab-case slug without accents" time="0.000018208">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="dataset entry &apos;turrican&apos; &gt; year is an integer between 1984 and 1995" time="0.000024459">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="dataset entry &apos;turrican&apos; &gt; system matches CPC regex" time="0.000015833">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="dataset entry &apos;turrican&apos; &gt; title is a non-empty string" time="0.000020541">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="dataset entry &apos;turrican&apos; &gt; developer and publisher are non-empty strings" time="0.000027667">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="dataset entry &apos;turrican&apos; &gt; description is &gt;= 200 chars" time="0.000019667">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="dataset entry &apos;turrican&apos; &gt; coverUrl starts with /covers/games/" time="0.000019375">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="dataset entry &apos;turrican&apos; &gt; quotes length is in [1, 2]" time="0.000023625">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="dataset entry &apos;turrican&apos; &gt; each quote has outlet, year in [1984,1995] and non-empty quote" time="0.000073001">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="dataset entry &apos;turrican&apos; &gt; each quote.url is undefined or starts with https://" time="0.000012041">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="dataset entry &apos;turrican&apos; &gt; genre is a member of GAME_GENRES" time="0.000021542">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="GAME_GENRES &gt; is sorted alphabetically" time="0.000073667">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="GAME_GENRES &gt; covers every game&apos;s genre" time="0.00014075">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="GAME_GENRES &gt; has no duplicates" time="0.000025375">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="dataset size &gt; contains exactly 16 games (10 CPC + 6 C64)" time="0.00003625">
+        </testcase>
+        <testcase classname="tests/games.test.ts" name="dataset size &gt; games-dataset has exactly 16 games (id-named test for acceptance criteria)" time="0.000022375">
+        </testcase>
+    </testsuite>
+    <testsuite name="tests/products.test.ts" timestamp="2026-12-08T21:41:55.343Z" hostname="agent-fcf266a0-8db8-4823-9-c7ec0038" tests="9" failures="0" errors="0" skipped="0" time="0.043690941">
+        <testcase classname="tests/products.test.ts" name="health &gt; returns 200 with status ok and a human-readable uptime" time="0.004265648">
+        </testcase>
+        <testcase classname="tests/products.test.ts" name="GET /products &gt; returns the full catalog" time="0.001271423">
+        </testcase>
+        <testcase classname="tests/products.test.ts" name="GET /products &gt; filters by category=Portatiles" time="0.000300668">
+        </testcase>
+        <testcase classname="tests/products.test.ts" name="GET /products &gt; rejects unknown categories with 400" time="0.000367544">
+        </testcase>
+        <testcase classname="tests/products.test.ts" name="GET /products &gt; filters by q=ThinkPad" time="0.000212876">
+        </testcase>
+        <testcase classname="tests/products.test.ts" name="GET /products &gt; accepts &apos;search&apos; as an alias for &apos;q&apos; (frontend compatibility)" time="0.000135376">
+        </testcase>
+        <testcase classname="tests/products.test.ts" name="GET /products/:id &gt; returns a product by id" time="0.000270543">
+        </testcase>
+        <testcase classname="tests/products.test.ts" name="GET /products/:id &gt; returns 404 when the product does not exist" time="0.000155917">
+        </testcase>
+        <testcase classname="tests/products.test.ts" name="CORS &gt; emits CORS headers for allowed origins" time="0.000129709">
+        </testcase>
+    </testsuite>
+    <testsuite name="tests/tours.test.ts" timestamp="2026-12-08T21:41:55.344Z" hostname="agent-fcf266a0-8db8-4823-9-c7ec0038" tests="75" failures="0" errors="0" skipped="0" time="0.043251606">
+        <testcase classname="tests/tours.test.ts" name="GET /tours &gt; returns all (10) ordered by year ASC" time="0.004338565">
+        </testcase>
+        <testcase classname="tests/tours.test.ts" name="GET /tours &gt; filters by decade=1990" time="0.000350752">
+        </testcase>
+        <testcase classname="tests/tours.test.ts" name="GET /tours &gt; filter q substring case-insensitive on name" time="0.000273335">
+        </testcase>
+        <testcase classname="tests/tours.test.ts" name="GET /tours &gt; filters by band exact match (Iron Maiden)" time="0.000352835">
+        </testcase>
+        <testcase classname="tests/tours.test.ts" name="GET /tours/:id &gt; GET /tours/:id existing" time="0.000289335">
+        </testcase>
+        <testcase classname="tests/tours.test.ts" name="GET /tours/:id &gt; GET /tours/:id 404 with error shape" time="0.000187876">
+        </testcase>
+        <testcase classname="tests/tours.test.ts" name="GET /tours/:id &gt; rejects invalid id pattern (../etc/passwd)" time="0.000208501">
+        </testcase>
+        <testcase classname="tests/tours.test.ts" name="dataset invariants &gt; ids son únicos y kebab-case ascii" time="0.000121501">
+        </testcase>
+        <testcase classname="tests/tours.test.ts" name="dataset entry &apos;world-slavery-tour&apos; &gt; descriptions &gt;=200 chars" time="0.000037667">
+        </testcase>
+        <testcase classname="tests/tours.test.ts" name="dataset entry &apos;world-slavery-tour&apos; &gt; band is a member of TOUR_BANDS" time="0.000038334">
+        </testcase>
+        <testcase classname="tests/tours.test.ts" name="dataset entry &apos;world-slavery-tour&apos; &gt; decade is a member of TOUR_DECADES" time="0.000037792">
+        </testcase>
+        <testcase classname="tests/tours.test.ts" name="dataset entry &apos;world-slavery-tour&apos; &gt; countries has &gt;=3 non-empty entries" time="0.000164167">
+        </testcase>
+        <testcase classname="tests/tours.test.ts" name="dataset entry &apos;world-slavery-tour&apos; &gt; showsCount is a positive integer" time="0.000051584">
+        </testcase>
+        <testcase classname="tests/tours.test.ts" name="dataset entry &apos;world-slavery-tour&apos; &gt; coverUrl starts with /covers/tours/" time="0.000030042">
+        </testcase>
+        <testcase classname="tests/tours.test.ts" name="dataset entry &apos;monsters-of-rock-86&apos; &gt; descriptions &gt;=200 chars" time="0.000027333">
+        </testcase>
+        <testcase classname="tests/tours.test.ts" name="dataset entry &apos;monsters-of-rock-86&apos; &gt; band is a member of TOUR_BANDS" time="0.000042">
+        </testcase>
+        <testcase classname="tests/tours.test.ts" name="dataset entry &apos;monsters-of-rock-86&apos; &gt; decade is a member of TOUR_DECADES" time="0.000030584">
+        </testcase>
+        <testcase classname="tests/tours.test.ts" name="dataset entry &apos;monsters-of-rock-86&apos; &gt; countries has &gt;=3 non-empty entries" time="0.00006025">
+        </testcase>
+        <testcase classname="tests/tours.test.ts" name="dataset entry &apos;monsters-of-rock-86&apos; &gt; showsCount is a positive integer" time="0.0000285">
+        </testcase>
+        <testcase classname="tests/tours.test.ts" name="dataset entry &apos;monsters-of-rock-86&apos; &gt; coverUrl starts with /covers/tours/" time="0.000018125">
+        </testcase>
+        <testcase classname="tests/tours.test.ts" name="dataset entry &apos;damaged-justice-tour&apos; &gt; descriptions &gt;=200 chars" time="0.000026833">
+        </testcase>
+        <testcase classname="tests/tours.test.ts" name="dataset entry &apos;damaged-justice-tour&apos; &gt; band is a member of TOUR_BANDS" time="0.000026833">
+        </testcase>
+        <testcase classname="tests/tours.test.ts" name="dataset entry &apos;damaged-justice-tour&apos; &gt; decade is a member of TOUR_DECADES" time="0.000026">
+        </testcase>
+        <testcase classname="tests/tours.test.ts" name="dataset entry &apos;damaged-justice-tour&apos; &gt; countries has &gt;=3 non-empty entries" time="0.000094208">
+        </testcase>
+        <testcase classname="tests/tours.test.ts" name="dataset entry &apos;damaged-justice-tour&apos; &gt; showsCount is a positive integer" time="0.000022126">
+        </testcase>
+        <testcase classname="tests/tours.test.ts" name="dataset entry &apos;damaged-justice-tour&apos; &gt; coverUrl starts with /covers/tours/" time="0.000028291">
+        </testcase>
+        <testcase classname="tests/tours.test.ts" name="dataset entry &apos;clash-of-the-titans&apos; &gt; descriptions &gt;=200 chars" time="0.000025292">
+        </testcase>
+        <testcase classname="tests/tours.test.ts" name="dataset entry &apos;clash-of-the-titans&apos; &gt; band is a member of TOUR_BANDS" time="0.000024916">
+        </testcase>
+        <testcase classname="tests/tours.test.ts" name="dataset entry &apos;clash-of-the-titans&apos; &gt; decade is a member of TOUR_DECADES" time="0.000024208">
+        </testcase>
+        <testcase classname="tests/tours.test.ts" name="dataset entry &apos;clash-of-the-titans&apos; &gt; countries has &gt;=3 non-empty entries" time="0.000073917">
+        </testcase>
+        <testcase classname="tests/tours.test.ts" name="dataset entry &apos;clash-of-the-titans&apos; &gt; showsCount is a positive integer" time="0.000021875">
+        </testcase>
+        <testcase classname="tests/tours.test.ts" name="dataset entry &apos;clash-of-the-titans&apos; &gt; coverUrl starts with /covers/tours/" time="0.000016709">
+        </testcase>
+        <testcase classname="tests/tours.test.ts" name="dataset entry &apos;cowboys-from-hell-tour&apos; &gt; descriptions &gt;=200 chars" time="0.000024666">
+        </testcase>
+        <testcase classname="tests/tours.test.ts" name="dataset entry &apos;cowboys-from-hell-tour&apos; &gt; band is a member of TOUR_BANDS" time="0.000024417">
+        </testcase>
+        <testcase classname="tests/tours.test.ts" name="dataset entry &apos;cowboys-from-hell-tour&apos; &gt; decade is a member of TOUR_DECADES" time="0.000024333">
+        </testcase>
+        <testcase classname="tests/tours.test.ts" name="dataset entry &apos;cowboys-from-hell-tour&apos; &gt; countries has &gt;=3 non-empty entries" time="0.000084667">
+        </testcase>
+        <testcase classname="tests/tours.test.ts" name="dataset entry &apos;cowboys-from-hell-tour&apos; &gt; showsCount is a positive integer" time="0.00002325">
+        </testcase>
+        <testcase classname="tests/tours.test.ts" name="dataset entry &apos;cowboys-from-hell-tour&apos; &gt; coverUrl starts with /covers/tours/" time="0.000017292">
+        </testcase>
+        <testcase classname="tests/tours.test.ts" name="dataset entry &apos;use-your-illusion-tour&apos; &gt; descriptions &gt;=200 chars" time="0.00002525">
+        </testcase>
+        <testcase classname="tests/tours.test.ts" name="dataset entry &apos;use-your-illusion-tour&apos; &gt; band is a member of TOUR_BANDS" time="0.000035291">
+        </testcase>
+        <testcase classname="tests/tours.test.ts" name="dataset entry &apos;use-your-illusion-tour&apos; &gt; decade is a member of TOUR_DECADES" time="0.000025709">
+        </testcase>
+        <testcase classname="tests/tours.test.ts" name="dataset entry &apos;use-your-illusion-tour&apos; &gt; countries has &gt;=3 non-empty entries" time="0.000107292">
+        </testcase>
+        <testcase classname="tests/tours.test.ts" name="dataset entry &apos;use-your-illusion-tour&apos; &gt; showsCount is a positive integer" time="0.000022584">
+        </testcase>
+        <testcase classname="tests/tours.test.ts" name="dataset entry &apos;use-your-illusion-tour&apos; &gt; coverUrl starts with /covers/tours/" time="0.000016625">
+        </testcase>
+        <testcase classname="tests/tours.test.ts" name="dataset entry &apos;black-album-tour&apos; &gt; descriptions &gt;=200 chars" time="0.000023959">
+        </testcase>
+        <testcase classname="tests/tours.test.ts" name="dataset entry &apos;black-album-tour&apos; &gt; band is a member of TOUR_BANDS" time="0.000029083">
+        </testcase>
+        <testcase classname="tests/tours.test.ts" name="dataset entry &apos;black-album-tour&apos; &gt; decade is a member of TOUR_DECADES" time="0.0000265">
+        </testcase>
+        <testcase classname="tests/tours.test.ts" name="dataset entry &apos;black-album-tour&apos; &gt; countries has &gt;=3 non-empty entries" time="0.000096959">
+        </testcase>
+        <testcase classname="tests/tours.test.ts" name="dataset entry &apos;black-album-tour&apos; &gt; showsCount is a positive integer" time="0.00002225">
+        </testcase>
+        <testcase classname="tests/tours.test.ts" name="dataset entry &apos;black-album-tour&apos; &gt; coverUrl starts with /covers/tours/" time="0.000016208">
+        </testcase>
+        <testcase classname="tests/tours.test.ts" name="dataset entry &apos;ozzfest-1996&apos; &gt; descriptions &gt;=200 chars" time="0.000023625">
+        </testcase>
+        <testcase classname="tests/tours.test.ts" name="dataset entry &apos;ozzfest-1996&apos; &gt; band is a member of TOUR_BANDS" time="0.000023209">
+        </testcase>
+        <testcase classname="tests/tours.test.ts" name="dataset entry &apos;ozzfest-1996&apos; &gt; decade is a member of TOUR_DECADES" time="0.000023209">
+        </testcase>
+        <testcase classname="tests/tours.test.ts" name="dataset entry &apos;ozzfest-1996&apos; &gt; countries has &gt;=3 non-empty entries" time="0.000049709">
+        </testcase>
+        <testcase classname="tests/tours.test.ts" name="dataset entry &apos;ozzfest-1996&apos; &gt; showsCount is a positive integer" time="0.000022208">
+        </testcase>
+        <testcase classname="tests/tours.test.ts" name="dataset entry &apos;ozzfest-1996&apos; &gt; coverUrl starts with /covers/tours/" time="0.000016667">
+        </testcase>
+        <testcase classname="tests/tours.test.ts" name="dataset entry &apos;iowa-world-tour&apos; &gt; descriptions &gt;=200 chars" time="0.000022375">
+        </testcase>
+        <testcase classname="tests/tours.test.ts" name="dataset entry &apos;iowa-world-tour&apos; &gt; band is a member of TOUR_BANDS" time="0.000023375">
+        </testcase>
+        <testcase classname="tests/tours.test.ts" name="dataset entry &apos;iowa-world-tour&apos; &gt; decade is a member of TOUR_DECADES" time="0.000023667">
+        </testcase>
+        <testcase classname="tests/tours.test.ts" name="dataset entry &apos;iowa-world-tour&apos; &gt; countries has &gt;=3 non-empty entries" time="0.000084959">
+        </testcase>
+        <testcase classname="tests/tours.test.ts" name="dataset entry &apos;iowa-world-tour&apos; &gt; showsCount is a positive integer" time="0.000022667">
+        </testcase>
+        <testcase classname="tests/tours.test.ts" name="dataset entry &apos;iowa-world-tour&apos; &gt; coverUrl starts with /covers/tours/" time="0.00001625">
+        </testcase>
+        <testcase classname="tests/tours.test.ts" name="dataset entry &apos;judas-priest-redeemer&apos; &gt; descriptions &gt;=200 chars" time="0.000023666">
+        </testcase>
+        <testcase classname="tests/tours.test.ts" name="dataset entry &apos;judas-priest-redeemer&apos; &gt; band is a member of TOUR_BANDS" time="0.000024417">
+        </testcase>
+        <testcase classname="tests/tours.test.ts" name="dataset entry &apos;judas-priest-redeemer&apos; &gt; decade is a member of TOUR_DECADES" time="0.000022834">
+        </testcase>
+        <testcase classname="tests/tours.test.ts" name="dataset entry &apos;judas-priest-redeemer&apos; &gt; countries has &gt;=3 non-empty entries" time="0.000138001">
+        </testcase>
+        <testcase classname="tests/tours.test.ts" name="dataset entry &apos;judas-priest-redeemer&apos; &gt; showsCount is a positive integer" time="0.000023959">
+        </testcase>
+        <testcase classname="tests/tours.test.ts" name="dataset entry &apos;judas-priest-redeemer&apos; &gt; coverUrl starts with /covers/tours/" time="0.000017083">
+        </testcase>
+        <testcase classname="tests/tours.test.ts" name="TOUR_BANDS &gt; is sorted alphabetically" time="0.000258085">
+        </testcase>
+        <testcase classname="tests/tours.test.ts" name="TOUR_BANDS &gt; has no duplicates" time="0.000031709">
+        </testcase>
+        <testcase classname="tests/tours.test.ts" name="TOUR_BANDS &gt; covers every tour&apos;s band" time="0.000110334">
+        </testcase>
+        <testcase classname="tests/tours.test.ts" name="TOUR_DECADES &gt; is sorted ascending" time="0.000037834">
+        </testcase>
+        <testcase classname="tests/tours.test.ts" name="TOUR_DECADES &gt; has no duplicates" time="0.000031458">
+        </testcase>
+        <testcase classname="tests/tours.test.ts" name="TOUR_DECADES &gt; contains exactly 1980, 1990, 2000" time="0.00002975">
+        </testcase>
+        <testcase classname="tests/tours.test.ts" name="dataset size &gt; contains exactly 10 tours" time="0.000108376">
+        </testcase>
+    </testsuite>
+    <testsuite name="tests/version.test.ts" timestamp="2026-12-08T21:41:55.348Z" hostname="agent-fcf266a0-8db8-4823-9-c7ec0038" tests="6" failures="0" errors="0" skipped="0" time="0.054609083">
+        <testcase classname="tests/version.test.ts" name="GET /api/version &gt; returns 200 with name, version and commit" time="0.006967163">
+        </testcase>
+        <testcase classname="tests/version.test.ts" name="GET /api/version &gt; returns name and version matching package.json" time="0.001150214">
+        </testcase>
+        <testcase classname="tests/version.test.ts" name="GET /api/version &gt; returns the short git commit hash when .git metadata is available" time="0.002046177">
+        </testcase>
+        <testcase classname="tests/version.test.ts" name="GET /api/version &gt; does not require authentication headers" time="0.000961088">
+        </testcase>
+        <testcase classname="tests/version.test.ts" name="getGitCommit &gt; returns the short git commit hash via the real execSync" time="0.001035922">
+        </testcase>
+        <testcase classname="tests/version.test.ts" name="getGitCommit &gt; degrades to &quot;dev&quot; when git metadata is unavailable (no .git / execSync fails)" time="0.000064959">
+        </testcase>
+    </testsuite>
+</testsuites>
