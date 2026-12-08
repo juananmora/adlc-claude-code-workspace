@@ -40,7 +40,7 @@ lectura simple y su presentación).
 
 ## 2. frontend-engineer — footer con versión y fallback
 
-- [ ] 2.1 Añadir `apps/web/lib/version-api.ts` con una función
+- [x] 2.1 Añadir `apps/web/lib/version-api.ts` con una función
   `fetchVersion()` que llama a `GET /api/version` usando el mismo patrón
   `resolveApiBase()` de `apps/web/lib/api.ts` (DEC-005/DEC-006), con
   `cache: "no-store"` y manejo explícito de error/timeout que no propaga
@@ -48,7 +48,7 @@ lectura simple y su presentación).
   - Verificación: `apps/web/lib/version-api.ts` — inspección de código; sin
     test runner disponible en `apps/web` (ver Notas de proceso del delta de
     criterios), se valida junto con 2.2 por verificación manual.
-- [ ] 2.2 Actualizar `apps/web/components/iron-deck-footer.tsx` para
+- [x] 2.2 Actualizar `apps/web/components/iron-deck-footer.tsx` para
   consumir `fetchVersion()` y mostrar «Versión X.Y.Z (commit)» con los
   valores de la respuesta, o «Versión no disponible» si la llamada falla,
   no responde o tarda demasiado — sin romper el render del resto de la
