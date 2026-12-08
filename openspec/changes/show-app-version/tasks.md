@@ -63,12 +63,12 @@ lectura simple y su presentación).
 
 ## 3. qa-engineer — tests y smoke (obligatorio)
 
-- [ ] 3.1 Ejecutar `npm test` y `npm run build` (type-check) en `apps/api`
+- [x] 3.1 Ejecutar `npm test` y `npm run build` (type-check) en `apps/api`
   completos, no solo `version.test.ts`, para confirmar que no hay regresión
   sobre las rutas existentes (RF-01, RNF-01, RNF-02). Depende de 1.3
   - Verificación: salida de `npm test` y `npm run build` en `apps/api`,
     adjunta en `reports/iter-15/qa-engineer.md`.
-- [ ] 3.2 Smoke manual end-to-end contra Docker (`docker-compose up`, no
+- [x] 3.2 Smoke manual end-to-end contra Docker (`docker-compose up`, no
   contra host — lección DEC-005): navegar varias rutas de `apps/web` y
   comprobar el footer con versión/commit real; parar el contenedor `api` y
   comprobar «Versión no disponible» sin errores de consola del navegador
