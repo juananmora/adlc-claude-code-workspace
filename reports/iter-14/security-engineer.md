@@ -128,3 +128,114 @@ scope de `apps/api/package-lock.json` que ya toca esta iteración).
 - Sin secretos, sin cambios en `apps/web`, sin input sin validar introducido.
 - No se cierra la fase de seguridad hasta que `npm audit --audit-level=high`
   en `apps/api` vuelva a 0 y yo mismo re-ejecute el comando.
+
+---
+
+# Addendum — Re-validación tras refresco de lockfile (tarea 3.3)
+
+## Skills ejecutadas
+- Skill(skill: "security-review") → aplicada (re-ejecución, no basada en el "fixed" del implementador)
+
+Tras la tarea 1.5 (`backend-engineer` ejecutó `npm install` dentro de
+`apps/api` sin tocar `package.json`), vuelvo a correr yo mismo, ahora, los
+checks que estaban en rojo en la primera vuelta (SEC-14-H1/H2/H3). No doy el
+fix por bueno hasta confirmar con el comando.
+
+## Checks re-ejecutados
+
+### 1. `npm audit --audit-level=high` (apps/api)
+```
+$ cd apps/api && npm audit --audit-level=high
+found 0 vulnerabilities
+```
+0 vulnerabilidades `high`/`critical`. RNF-02 pasa de rojo a verde.
+
+### 2. Resolución real de versiones (confirmación de que el refresh tocó lo que debía)
+```
+$ npm ls fastify vitest ms
+api@0.1.0
++-- fastify@5.12.8
++-- ms@2.1.3
+`-- vitest@4.1.12
+```
+`fastify@5.12.8` y `vitest@4.1.12` — ambas dentro de los rangos ya
+declarados (`^5.1.0`, `^4.1.6`) y en las versiones que cerraban los 7 HIGH
+de SEC-14-H1/H2/H3 (fastify request-validation bypass, cadena vite/postcss/
+source-map-js, find-my-way/nanoid/fast-uri). Confirmado: cierro
+SEC-14-H1, SEC-14-H2 y SEC-14-H3 → **Resuelto**.
+
+### 3. `package.json` no se tocó (el refresh fue solo de lockfile, como exigía el plan)
+```
+$ git log --oneline -- apps/api/package.json
+a81de84 aidlc(adlc-backend): ...   # commit de la tarea 1.1 (ms), sin commits posteriores
+```
+`apps/api/package.json` no cambió desde la instalación de `ms`; solo
+`apps/api/package-lock.json` recibió el refresh. Correcto: no se alteró
+ningún rango semver para forzar el fix.
+
+### 4. Suite de tests tras el refresh (no rompe nada)
+```
+$ npm test
+ Test Files  6 passed (6)
+      Tests  511 passed (511)
+```
+
+### 5. Alcance del diff completo de la iteración (RNF-01, re-confirmado)
+```
+$ git diff a81de84 HEAD --name-only
+apps/api/package-lock.json
+openspec/changes/add-health-uptime-human/tasks.md
+openspec/changes/add-health-uptime-human/verify-report.md
+reports/iter-14/backend-engineer.md
+reports/iter-14/qa-engineer.md
+reports/iter-14/reviewer.md
+reports/iter-14/security-engineer.md
+reports/iter-14/smoke-health.png
+```
+0 archivos bajo `apps/web/` → RNF-01 se mantiene verde.
+
+### 6. Secretos (re-confirmación, el diff no introduce ninguno)
+```
+git grep -nE "(AKIA|ASIA|AIza|sk_live|ghp_|gho_|github_pat_|-----BEGIN)" -- apps/api ':(exclude)node_modules'
+→ sin resultados
+git grep -nE "(password|secret|api_key|token)\s*[:=]\s*['\"][^'\"]{8,}" -- apps/api ':(exclude)node_modules' ':(exclude)*.test.*'
+→ sin resultados
+```
+
+### 7. Resto del checklist (sin cambios respecto a la primera vuelta, no aplica)
+- Terraform/IaC: no hay `.tf` en el diff de esta iteración — N/A.
+- Docker/compose: no hay `Dockerfile`/`docker-compose.yml` en el diff — N/A.
+- GitHub Actions: no hay `.github/workflows/**` en el diff — N/A.
+- CORS/validación de input en `apps/api/src/app.ts`: handler de `/health`
+  (líneas 32-35) sin input (sin querystring/params/body) — no aplica schema
+  de validación; CORS no se toca en este diff, sigue restrictivo.
+- Frontend (`apps/web`): sin cambios (confirmado en punto 5) — N/A.
+- `ms@2.1.3`: supply-chain ya revisado en la tabla original (tarea 3.2),
+  sin cambios — sigue sin hallazgos.
+
+## Tabla de findings actualizada
+
+| ID | Severidad | Área | Hallazgo | Evidencia | Recomendación | Estado |
+|---|---|---|---|---|---|---|
+| SEC-14-H1 | HIGH | apps/api (fastify) | 4 CVEs high en `fastify@5.1.0` | `npm audit` 1ª vuelta | `npm install` (lockfile refresh) | **Resuelto** — `npm audit --audit-level=high` reconfirma 0 vulnerabilidades; `fastify@5.12.8` resuelto |
+| SEC-14-H2 | HIGH | apps/api (vite/vitest/postcss/source-map-js) | 6 CVEs high/moderate en cadena vite/vitest | `npm audit` 1ª vuelta | `npm install` (lockfile refresh) | **Resuelto** — `vitest@4.1.12` resuelto, 0 vulnerabilidades |
+| SEC-14-H3 | HIGH | apps/api (find-my-way, nanoid, fast-uri) | DoS/SSRF en transitivas de fastify/ajv | `npm audit` 1ª vuelta | `npm install` (lockfile refresh) | **Resuelto** — arrastradas por el mismo refresh, 0 vulnerabilidades |
+| SEC-14-L1 | — | apps/api | `ms@2.1.3`: supply-chain limpio | ver tarea 3.2 | sin acción | Cerrado (sin cambios) |
+
+**Conteo final: 0 CRITICAL / 0 HIGH / 0 MEDIUM / 0 LOW**
+
+## Veredicto final (re-emitido, tarea 3.3)
+
+**APROBADO**
+
+- 0 CRITICAL, 0 HIGH abiertos — `npm audit --audit-level=high` en `apps/api`
+  confirma `found 0 vulnerabilities`, re-ejecutado por mí mismo (no me fío
+  del "fixed" del implementador).
+- 511/511 tests en verde tras el refresh de lockfile — no se rompió nada.
+- `apps/web` sigue sin tocar (RNF-01 verde).
+- `apps/api/package.json` no cambió (el refresh fue solo del lockfile, como
+  exigía el plan — ningún rango semver se amplió para forzar el fix).
+- Sin secretos, sin IaC/Docker/CI/CD en el diff, `ms@2.1.3` limpio en
+  supply-chain.
+- Queda abierta la tarea 4.2 (re-auditoría del `reviewer`), fuera del
+  alcance de esta stage.
