@@ -30,6 +30,10 @@ resource "azurerm_mssql_server" "this" {
   public_network_access_enabled = false
   tags                          = var.tags
 
+  identity {
+    type = "SystemAssigned"
+  }
+
   azuread_administrator {
     login_username              = var.azuread_admin_login
     object_id                   = var.azuread_admin_object_id

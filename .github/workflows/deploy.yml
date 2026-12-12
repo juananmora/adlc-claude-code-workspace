@@ -50,7 +50,7 @@ jobs:
       - name: Build API
         working-directory: apps/api
         run: |
-          npm ci
+          npm ci --ignore-scripts
           npm run build
 
       - name: Build Web
@@ -59,7 +59,7 @@ jobs:
           # Placeholder; el deploy real reemplaza este valor por el del entorno.
           NEXT_PUBLIC_API_BASE_URL: http://localhost:4000
         run: |
-          npm ci
+          npm ci --ignore-scripts
           npm run build
 
       - name: Upload API artifact

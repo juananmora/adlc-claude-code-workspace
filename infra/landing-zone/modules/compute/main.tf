@@ -98,9 +98,10 @@ resource "azurerm_container_app" "api" {
   }
 
   ingress {
-    external_enabled = !local.ingress_internal
-    target_port      = var.target_port
-    transport        = "auto"
+    external_enabled        = !local.ingress_internal
+    target_port             = var.target_port
+    transport               = "auto"
+    client_certificate_mode = "Ignore" # autenticación de clientes vía API, no mTLS; decisión explícita (S6382)
 
     traffic_weight {
       latest_revision = true

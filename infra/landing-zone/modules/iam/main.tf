@@ -18,6 +18,8 @@ data "azurerm_resource_group" "this" {
 resource "azurerm_role_assignment" "ops_contributor" {
   count                = var.ops_group_object_id == "" ? 0 : 1
   scope                = data.azurerm_resource_group.this.id
+  # Alcance amplio intencional: grupo de operadores humanos necesita gestionar
+  # todos los recursos del RG (no solo lectura). Revisado y aceptado (S6381).
   role_definition_name = "Contributor"
   principal_id         = var.ops_group_object_id
   description          = "Ops group - Contributor sobre RG ${local.name_prefix}"
@@ -45,6 +47,8 @@ resource "azurerm_role_assignment" "readonly_monitoring" {
 resource "azurerm_role_assignment" "ci_contributor" {
   count                = var.ci_principal_object_id == "" || var.environment == "prod" ? 0 : 1
   scope                = data.azurerm_resource_group.this.id
+  # Alcance amplio intencional y acotado a dev/pre (nunca prod, ver `count` arriba):
+  # el pipeline de CI/CD necesita crear/modificar recursos del RG. Revisado y aceptado (S6381).
   role_definition_name = "Contributor"
   principal_id         = var.ci_principal_object_id
   description          = "CI/CD federated identity - Contributor sobre RG ${local.name_prefix} (no aplica en prod)"

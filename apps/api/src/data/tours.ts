@@ -226,7 +226,7 @@ export const TOURS: readonly Tour[] = [
  */
 export const TOUR_BANDS: readonly string[] = Array.from(
   new Set(TOURS.map((t) => t.band)),
-).sort();
+).sort((a, b) => a.localeCompare(b));
 
 /**
  * Décadas únicas presentes en el dataset (1980, 1990, 2000), ordenadas

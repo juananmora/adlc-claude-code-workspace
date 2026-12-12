@@ -203,7 +203,7 @@ export const CONSOLES: readonly Console[] = [
  */
 export const CONSOLE_MANUFACTURERS: readonly string[] = Array.from(
   new Set(CONSOLES.map((c) => c.manufacturer)),
-).sort();
+).sort((a, b) => a.localeCompare(b));
 
 /**
  * Generaciones únicas presentes en el dataset, ordenadas ascendentemente.
