@@ -1,0 +1,15 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: adlc-claude-code-workspace
+  description: ADLC Claude Code workspace
+  tags:
+    - typescript
+    - adlc
+spec:
+  type: service
+  lifecycle: experimental
+  owner: group:adlc-team
+  system: adlc
+  dependsOn:
+    - component:adlc-claude
